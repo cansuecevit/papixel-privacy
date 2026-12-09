@@ -35,7 +35,7 @@
 <!-- ======================= TÜRKÇE ======================= -->
 <section id="tr" class="lang-section" lang="tr">
 <h1>Gizlilik Politikası</h1>
-<p class="meta">Tükür: Balkon Belası (Android, <code>com.papixel.balconybandit</code>)<br>Son güncelleme: 3 Aralık 2026</p>
+<p class="meta">Tükür: Balkon Belası (Android, <code>com.papixel.balconybandit</code>)<br>Son güncelleme: 9 Aralık 2026</p>
 
 <div class="box">
 <p><strong>Kısaca</strong></p>
@@ -43,6 +43,7 @@
   <li>Oyunu hesap açmadan oynarsınız. Adınızı, e-postanızı, telefon numaranızı, rehberinizi, fotoğraflarınızı ve kesin konumunuzu istemeyiz; kamera ve mikrofon kullanılmaz.</li>
   <li>Oyun ücretsizdir ve reklam içerir. Tek seferlik “Reklamları Kaldır” satın alımıyla zorunlu reklamlar kapanır.</li>
   <li>Reklamları sunan Google, reklam kimliği gibi cihaz bilgilerini kullanır. Gerekli olan ülkelerde kişiselleştirilmiş reklamdan önce izninizi isteriz; bu tercihi istediğiniz zaman değiştirebilirsiniz.</li>
+  <li>Oyunu iyileştirmek için anonim kullanım ölçümü ve çökme raporları (Google Firebase) kullanırız. İzin ekranı olan bölgelerde yalnızca izninizle başlar; her yerde <em>Ayarlar › Reklamlar ve gizlilik</em> bölümünden kapatabilirsiniz.</li>
   <li>Verilerinizi para karşılığında satmayız.</li>
 </ul>
 </div>
@@ -65,6 +66,14 @@
 <h3>Oyun ilerlemesi</h3>
 <p>Deneyim puanı (XP), seviye, görevler, açılan kozmetikler, maç sonuçları ve oyun istatistikleri. İlerlemenizi saklamak ve hileli puan kazanımını önlemek için işlenir.</p>
 
+<h3>Google Play Oyunları (bulut kaydı)</h3>
+<p>Android sürümü, oyun ilerlemenizi (XP, seviye, görevler, açılan görünümler, albüm ve istatistikler) Google Play Oyunları’nın “kayıtlı oyun” özelliğiyle Google hesabınızda saklar; böylece başka bir telefonda devam edebilirsiniz. Oyun adınızı, e-postanızı veya oturum jetonunuzu okumaz; Play Oyunları SDK’sı oyuncu kimliğinizi bilir.</p>
+<ul>
+  <li>Amaç: ilerlemenizi kaybolmayacak şekilde saklamak ve cihazlar arasında taşımak.</li>
+  <li>Hukuki sebep: sözleşmenin ifası (oyunu size sunmak).</li>
+  <li>Silmek için Play Oyunları ayarlarından kayıtlı oyunu silebilir veya bize yazabilirsiniz.</li>
+</ul>
+
 <h3>Arkadaşla oyun</h3>
 <p>Arkadaşınızla oynarken oda kodu, oyun içi hareketler ve bağlantı için gereken IP adresleri iki cihaz arasında aktarılır. Aynı Wi-Fi ağındaysanız veriler doğrudan ağ içinde gider; internet üzerinden oynarken bağlantı Unity Relay üzerinden kurulur. Oyunda sohbet, sesli konuşma veya serbest metin yoktur. Oda kodu oyun bitince geçersiz olur.</p>
 
@@ -86,8 +95,19 @@
 <p>Amaç: reklam göstermek, aynı reklamın çok sık görünmesini engellemek, reklam sonuçlarını ölçmek ve reklam sahteciliğini önlemek. İzniniz varsa reklamlar ilgi alanlarınıza göre kişiselleştirilebilir.</p>
 <p>Hukuki sebep: kişiselleştirilmiş reklam için <strong>açık rızanız</strong>; kişiselleştirilmemiş reklam ve sahtecilik önleme için meşru menfaatimiz.</p>
 
-<h3>Teknik tanılama</h3>
-<p>Oyun çökerse veya hata verirse cihaz modeli, işletim sistemi sürümü ve hata kaydı gibi teknik bilgiler Unity’ye ve Google’a (AdMob) gidebilir. Bunları hataları düzeltmek ve oyunun çalışmasını iyileştirmek için kullanırız (meşru menfaat).</p>
+<h3>Kullanım ölçümü ve çökme raporları (Firebase)</h3>
+<p>Oyunun nasıl oynandığını anlamak ve hataları düzeltmek için Google’ın Firebase hizmetlerini (Google Analytics for Firebase ve Crashlytics) kullanırız. Google bu verileri bizim adımıza işler.</p>
+<ul>
+  <li><strong>Neler toplanır:</strong> anonim oyun olayları (oyun türü, seviye, oyun süresi ve puan aralığı, eğitim adımı, reklam ve “Reklamları Kaldır” ekranlarıyla etkileşim, arkadaşla oda kurma sonucu gibi); bu kuruluma özgü rastgele bir uygulama kimliği; cihaz modeli, işletim sistemi ve uygulama sürümü, dil; IP adresinden çıkarılan yaklaşık konum (IP adresiniz Analytics’te kaydedilmez); “Reklamları Kaldır” satın alımı olayı (ürün kimliği, adı, fiyatı); oyun çökerse hata kaydı, uygulama durumu ve cihaz bilgisi.</li>
+  <li><strong>Neler toplanmaz:</strong> adınız, takma adınız, oda kodları, oyun içi veya Google Play Oyunları kimlikleri, serbest metin, kesin konum. Reklam kimliği bu ölçüm için kullanılmaz.</li>
+  <li>Amaç: oyunu iyileştirmek, zor bölümleri ve hataları bulmak, çökmeleri düzeltmek.</li>
+  <li>Hukuki sebep: Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de <strong>açık rızanız</strong> (izin ekranı); diğer ülkelerde meşru menfaatimiz, ve istediğiniz zaman kapatabilirsiniz.</li>
+  <li>Kapatma: <em>Ayarlar › Reklamlar ve gizlilik › Anonim kullanım ve çökme verisi</em>. İzin ekranı olan bölgelerde ayrıca <em>Gizlilik seçenekleri</em>. Kapatınca ölçüm ve çökme raporu gönderimi durur.</li>
+  <li>Google Analytics verilerini Google’ın kendi ürünlerini iyileştirmesi için paylaşma seçeneklerini kapalı tuttuk.</li>
+</ul>
+
+<h3>Teknik tanılama (diğer hizmetler)</h3>
+<p>Oyun çökerse veya hata verirse cihaz modeli, işletim sistemi sürümü ve hata kaydı gibi teknik bilgiler Unity’ye ve Google’a (AdMob) da gidebilir. Bunları hataları düzeltmek ve oyunun çalışmasını iyileştirmek için kullanırız (meşru menfaat).</p>
 
 <h3>Bize yazdığınızda</h3>
 <p>Bize e-posta gönderirseniz e-posta adresinizi ve mesajınızı yalnızca talebinizi yanıtlamak için kullanırız.</p>
@@ -95,6 +115,7 @@
 <h2>3. Reklam tercihleriniz</h2>
 <ul>
   <li><strong>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre:</strong> ilk açılışta bir izin ekranı görürsünüz. Seçiminizi oyundaki <em>Ayarlar › Reklamlar ve gizlilik › Gizlilik seçenekleri</em> bölümünden istediğiniz zaman değiştirebilirsiniz.</li>
+  <li><strong>Kullanım ölçümü ve çökme raporları:</strong> <em>Ayarlar › Reklamlar ve gizlilik › Anonim kullanım ve çökme verisi</em> anahtarını kapatın. İzin ekranı olan bölgelerde izninizi vermezseniz veya geri çekerseniz ölçüm zaten başlamaz.</li>
   <li><strong>Diğer ülkeler:</strong> kişiselleştirilmiş reklamı Android’de <em>Ayarlar › Google › Reklamlar</em> bölümünden reklam kimliğinizi silerek veya sıfırlayarak kapatabilirsiniz. Bu ayar Türkiye’de de geçerlidir.</li>
   <li>“Reklamları Kaldır” satın alındığında banner ve tam ekran reklamlar gösterilmez. Ödüllü reklamlar yalnızca siz isterseniz açılır.</li>
   <li>ABD’nin bazı eyaletlerinin yasaları kişiselleştirilmiş reklam için yapılan aktarımı “paylaşım” sayar. Bu paylaşımı yukarıdaki ayarlarla durdurabilirsiniz.</li>
@@ -104,7 +125,7 @@
 <p>Verileri yalnızca oyunu çalıştırmak için çalıştığımız şirketlerle, bu politikadaki amaçlarla sınırlı olarak paylaşırız:</p>
 <ul>
   <li><strong>Unity Technologies</strong> — çevrim içi hizmetler (kimlik, kayıt, uzaktan ayar, Relay). <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Gizlilik politikası</a></li>
-  <li><strong>Google</strong> — Google Play, ödeme, AdMob reklamları ve reklam izni ekranı. <a href="https://policies.google.com/privacy">Gizlilik politikası</a> · <a href="https://policies.google.com/technologies/partner-sites">Google, ortak uygulamalardaki verileri nasıl kullanır</a></li>
+  <li><strong>Google</strong> — Google Play, Play Oyunları, ödeme, AdMob reklamları, reklam izni ekranı ve Firebase (kullanım ölçümü, çökme raporları). <a href="https://policies.google.com/privacy">Gizlilik politikası</a> · <a href="https://policies.google.com/technologies/partner-sites">Google, ortak uygulamalardaki verileri nasıl kullanır</a></li>
 </ul>
 <p>Yasal olarak zorunlu olduğumuzda yetkili kamu kurumlarıyla da paylaşabiliriz.</p>
 
@@ -119,6 +140,8 @@
   <li>Satın alma kayıtları: Google Play hesabınızda Google tarafından tutulur; telefonunuzdaki kopya uygulamayı silene kadar kalır.</li>
   <li>Destek yazışmaları: talep kapandıktan sonra en fazla 1 yıl.</li>
   <li>Google’ın reklam için tuttuğu veriler: Google’ın kendi politikasındaki sürelerce.</li>
+  <li>Firebase kullanım ölçümü: olay verileri 2 ay, bir kuruluma bağlı kullanıcı düzeyindeki veriler son etkinlikten sonra 14 ay. Çökme raporları: 90 gün.</li>
+  <li>Play Oyunları kayıtlı oyunu: siz silene veya Google hesabınız kapanana kadar, Google hesabınızda.</li>
 </ul>
 
 <h2>7. Çocuklar</h2>
@@ -147,7 +170,7 @@
 <!-- ======================= ENGLISH ======================= -->
 <section id="en" class="lang-section" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>)<br>Last updated: 3 December 2026</p>
+<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>)<br>Last updated: 9 December 2026</p>
 
 <div class="box">
 <p><strong>In short</strong></p>
@@ -155,6 +178,7 @@
   <li>You play without creating an account. We do not ask for your name, email, phone number, contacts, photos or precise location, and the game does not use the camera or microphone.</li>
   <li>The game is free and shows ads. A one-time “Remove Ads” purchase turns off forced ads.</li>
   <li>Google, which serves the ads, uses device data such as the advertising ID. Where the law requires it, we ask for your consent before personalised ads, and you can change your choice at any time.</li>
+  <li>To improve the game we use anonymous usage statistics and crash reports (Google Firebase). In regions with a consent screen they start only with your consent; everywhere you can turn them off under <em>Settings › Ads and privacy</em>.</li>
   <li>We do not sell your data for money.</li>
 </ul>
 </div>
@@ -177,6 +201,14 @@
 <h3>Game progress</h3>
 <p>Experience points (XP), level, tasks, unlocked cosmetics, match results and game statistics, processed to keep your progress and to stop XP from being gained by cheating.</p>
 
+<h3>Google Play Games (cloud save)</h3>
+<p>The Android version keeps your game progress (XP, level, tasks, unlocked looks, album and statistics) in your Google account with Google Play Games’ “saved games” feature, so you can continue on another phone. The game does not read your name, email or sign-in token; the Play Games SDK knows your Play Games player ID.</p>
+<ul>
+  <li>Purpose: keeping your progress safe and moving it between devices.</li>
+  <li>Legal basis: performance of a contract (providing the game to you).</li>
+  <li>To delete it, remove the saved game in Play Games settings or email us.</li>
+</ul>
+
 <h3>Playing with a friend</h3>
 <p>When you play with a friend, the room code, in-game moves and the IP addresses needed to connect are exchanged between the two devices. On the same Wi-Fi network the data stays on that network; over the internet the connection goes through Unity Relay. There is no chat, voice or free text in the game. A room code stops working when the game ends.</p>
 
@@ -198,8 +230,19 @@
 <p>Purpose: showing ads, limiting how often the same ad appears, measuring ad results and preventing ad fraud. With your consent, ads may be personalised to your interests.</p>
 <p>Legal basis: your <strong>consent</strong> for personalised ads; our legitimate interest for non-personalised ads and fraud prevention.</p>
 
-<h3>Technical diagnostics</h3>
-<p>If the game crashes or hits an error, technical data such as device model, OS version and an error log may be sent to Unity and to Google (AdMob). We use it to fix bugs and improve how the game runs (legitimate interest).</p>
+<h3>Usage statistics and crash reports (Firebase)</h3>
+<p>To understand how the game is played and to fix bugs we use Google’s Firebase services (Google Analytics for Firebase and Crashlytics). Google processes this data on our behalf.</p>
+<ul>
+  <li><strong>What is collected:</strong> anonymous game events (such as game mode, level, play-time and score ranges, tutorial step, interaction with the ad and “Remove Ads” screens, whether setting up a friend room worked); a random app-instance ID specific to this installation; device model, operating system and app version, language; an approximate location derived from your IP address (your IP address is not logged in Analytics); the “Remove Ads” purchase event (product ID, name, price); and, if the game crashes, an error log, app state and device information.</li>
+  <li><strong>What is not collected:</strong> your name, nickname, room codes, in-game or Google Play Games IDs, free text, precise location. The advertising ID is not used for this measurement.</li>
+  <li>Purpose: improving the game, finding hard spots and bugs, fixing crashes.</li>
+  <li>Legal basis: your <strong>consent</strong> in the European Economic Area, United Kingdom and Switzerland (the consent screen); elsewhere our legitimate interest, and you can turn it off at any time.</li>
+  <li>Turning it off: <em>Settings › Ads and privacy › Anonymous usage and crash data</em>. Where a consent screen applies, also <em>Privacy options</em>. Once off, measurement and crash reports stop being sent.</li>
+  <li>We keep Google Analytics’ options for sharing data with Google’s own products switched off.</li>
+</ul>
+
+<h3>Technical diagnostics (other services)</h3>
+<p>If the game crashes or hits an error, technical data such as device model, OS version and an error log may also be sent to Unity and to Google (AdMob). We use it to fix bugs and improve how the game runs (legitimate interest).</p>
 
 <h3>When you contact us</h3>
 <p>If you email us, we use your email address and message only to answer your request.</p>
@@ -207,6 +250,7 @@
 <h2>3. Your ad choices</h2>
 <ul>
   <li><strong>European Economic Area, United Kingdom and Switzerland:</strong> you see a consent screen at first launch. You can change your choice at any time under <em>Settings › Ads and privacy › Privacy options</em> in the game.</li>
+  <li><strong>Usage statistics and crash reports:</strong> switch off <em>Settings › Ads and privacy › Anonymous usage and crash data</em>. Where a consent screen applies, nothing is measured until you consent, and withdrawing stops it.</li>
   <li><strong>Elsewhere:</strong> you can turn off personalised ads on Android under <em>Settings › Google › Ads</em> by deleting or resetting your advertising ID.</li>
   <li>After buying “Remove Ads” no banners or full-screen ads are shown. Rewarded ads only play when you ask for one.</li>
   <li>Some US state laws treat data passed on for personalised advertising as “sharing” or “targeted advertising”. You can opt out with the settings above.</li>
@@ -216,7 +260,7 @@
 <p>We share data only with the companies we use to run the game, and only for the purposes in this policy:</p>
 <ul>
   <li><strong>Unity Technologies</strong> — online services (sign-in, saves, remote settings, Relay). <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Privacy policy</a></li>
-  <li><strong>Google</strong> — Google Play, payments, AdMob ads and the ad consent screen. <a href="https://policies.google.com/privacy">Privacy policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+  <li><strong>Google</strong> — Google Play, Play Games, payments, AdMob ads, the ad consent screen and Firebase (usage statistics, crash reports). <a href="https://policies.google.com/privacy">Privacy policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
 </ul>
 <p>We may also disclose data to public authorities when the law requires it.</p>
 
@@ -231,6 +275,8 @@
   <li>Purchase records: kept by Google in your Google Play account; the copy on your phone stays until you uninstall the game.</li>
   <li>Support emails: at most 1 year after the request is closed.</li>
   <li>Data Google holds for advertising: as set out in Google’s own policy.</li>
+  <li>Firebase usage statistics: event data 2 months; user-level data tied to an installation 14 months after last activity. Crash reports: 90 days.</li>
+  <li>Play Games saved game: until you delete it or your Google account is closed, in your Google account.</li>
 </ul>
 
 <h2>7. Children</h2>
