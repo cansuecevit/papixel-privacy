@@ -1,79 +1,224 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veri Silme / Data Deletion — Tükür: Balkon Belası / Spit: Balcony Bandit</title>
-<!-- Published copy: https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html -->
+<title>Veri silme / Data deletion — Tükür: Balkon Belası / Spit: Balcony Bandit</title>
+<!-- Published copy: https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html. A change in one language belongs in all five. -->
+<script>document.documentElement.className = 'js';</script>
 <style>
-  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fbfaf7; --muted:#5b5b60; --line:#dedbd3; --accent:#b4532a; }
-  @media (prefers-color-scheme: dark) { :root { --fg:#ecebe8; --bg:#18181a; --muted:#a3a2a0; --line:#34343a; --accent:#ec9566; } }
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fbfaf7; --muted:#5b5b60; --line:#dedbd3; --accent:#b4532a; --on-accent:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#ecebe8; --bg:#18181a; --muted:#a3a2a0; --line:#34343a; --accent:#ec9566; --on-accent:#18181a; } }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   main { max-width:760px; margin:0 auto; padding:24px 20px 64px; }
   h1 { font-size:1.6rem; line-height:1.25; margin:0 0 4px; }
   h2 { font-size:1.15rem; margin:1.8rem 0 .4rem; }
+  h3 { font-size:1rem; margin:1.2rem 0 .2rem; }
   p, li { margin:.35rem 0; }
   ol, ul { padding-left:1.25rem; }
-  a { color:var(--accent); }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+  code { font-size:.92em; }
   .meta { color:var(--muted); font-size:.92rem; }
-  .lang { display:flex; gap:12px; margin:12px 0 24px; font-size:.95rem; }
+  .docs { display:flex; flex-wrap:wrap; gap:4px 16px; margin:12px 0 20px; font-size:.95rem; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:12px 0; }
+  .lang { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px; font-size:.95rem; }
+  .lang a { min-height:44px; padding:8px 16px; border:1px solid var(--line); border-radius:999px; color:var(--fg); text-decoration:none; display:inline-flex; align-items:center; }
+  .lang a:hover { border-color:var(--accent); }
+  .lang a[aria-current] { background:var(--accent); border-color:var(--accent); color:var(--on-accent); font-weight:600; }
   .lang-section + .lang-section { margin-top:56px; padding-top:24px; border-top:1px solid var(--line); }
+  .js .lang-section { display:none; margin-top:0; padding-top:0; border-top:0; scroll-margin-top:400px; }
+  .js .lang-section.on { display:block; }
 </style>
 </head>
 <body>
 <main>
 
-<nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a><a href="./">Gizlilik Politikası / Privacy Policy</a></nav>
+<nav class="lang" aria-label="Language"><a href="#tr" lang="tr">Türkçe</a><a href="#en" lang="en">English</a><a href="#de" lang="de">Deutsch</a><a href="#es" lang="es">Español</a><a href="#pt" lang="pt-BR">Português</a></nav>
 
-<section id="tr" class="lang-section" lang="tr">
+<section id="tr" class="lang-section" lang="tr" data-title="Veri silme — Tükür: Balkon Belası">
 <h1>Verilerinizi silme</h1>
 <p class="meta">Tükür: Balkon Belası (Android, <code>com.papixel.balconybandit</code>) · Geliştirici: Papixel</p>
+<p class="docs"><a href="./#tr">Gizlilik Politikası</a><a href="terms.html#tr">Kullanım Koşulları</a></p>
 
-<p>Oyun hesap açmanızı istemez; size ait çevrim içi veriler anonim bir oyuncu kimliğine bağlıdır. Verilerinizi iki şekilde silebilirsiniz.</p>
+<p>Oyun hesap açmanızı istemez; size ait çevrim içi veriler anonim bir oyuncu kimliğine bağlıdır. Telefonunuzdaki verileri kendiniz, çevrim içi verileri bize yazarak silebilirsiniz.</p>
 
 <h2>1. Telefonunuzdaki veriler</h2>
-<p>Ayarlarınız ve ilerlemenizin telefondaki kopyası, oyunu kaldırdığınızda ya da Android’de <em>Ayarlar › Uygulamalar › Tükür: Balkon Belası › Depolama › Verileri temizle</em> yolunu izlediğinizde hemen silinir.</p>
+<ul>
+  <li>Ayarlarınız, ilerlemenizin telefondaki kopyası ve satın alma makbuzları, oyunu kaldırdığınızda ya da Android’de <em>Ayarlar › Uygulamalar › Tükür: Balkon Belası › Depolama › Verileri temizle</em> yolunu izlediğinizde telefondan hemen silinir.</li>
+  <li>Android’in yedeklemesi açıksa Google hesabınızda bir yedek kalabilir ve oyunu yeniden yüklediğinizde geri gelebilir; bu yedeği Google hesabınızın yedekleme ayarlarından silebilirsiniz.</li>
+  <li>Google Play Oyunları’ndaki kayıtlı oyunu Play Oyunları ayarlarından silebilirsiniz.</li>
+</ul>
 
 <h2>2. Çevrim içi veriler</h2>
 <ol>
   <li><a href="mailto:papixel01@gmail.com?subject=Veri%20silme%20talebi%20-%20T%C3%BCk%C3%BCr%3A%20Balkon%20Belas%C4%B1">papixel01@gmail.com</a> adresine “Veri silme talebi – Tükür: Balkon Belası” konulu bir e-posta gönderin.</li>
-  <li>Hesabınızı bulabilmemiz için telefon modelinizi ve oyunu en son ne zaman oynadığınızı yazın.</li>
-  <li>Talebiniz size ait olduğunu doğruladıktan sonra en geç 30 gün içinde yerine getirilir ve size e-postayla bilgi verilir.</li>
+  <li>Kaydınızı bulabilmemiz için telefon modelinizi, oyunu en son ne zaman oynadığınızı ve satın alma yaptıysanız sipariş numarasını yazın.</li>
+  <li>Talebiniz, size ait olduğunu doğruladıktan sonra en geç 30 gün içinde yerine getirilir ve size e-postayla bilgi verilir.</li>
 </ol>
 
 <h2>Neler silinir, neler kalır</h2>
 <ul>
-  <li><strong>Silinir:</strong> anonim çevrim içi oyuncu kimliğiniz. İlerlemeniz sunucumuzda tutulmaz: telefondaki kopya 1. adımdaki yolla, Google Play Oyunları’ndaki kayıtlı oyun ise Play Oyunları ayarlarından silinir.</li>
-  <li><strong>Bizde kalmaz:</strong> satın alma bilgileri zaten sunucumuza gönderilmez. Satın alımlarınız Google Play hesabınızda durur; oyunu yeniden yüklediğinizde geri gelir. Silme işlemi para iadesi sağlamaz.</li>
+  <li><strong>Silinir:</strong> anonim çevrim içi oyuncu kimliğiniz ve bizimle yaptığınız yazışmalar (yasal olarak saklamamız gerekenler dışında).</li>
+  <li><strong>Bulabildiğimiz ölçüde silinir:</strong> Unity’deki satın alma kayıtları ile Firebase’deki kullanım ölçümü ve çökme raporları. Bunlar adınızı içermez; verdiğiniz bilgilerle sizinle eşleştirebildiklerimizin silinmesini sağlarız. Eşleştiremediklerimiz <a href="./#tr-saklama">saklama süresi</a> dolunca silinir.</li>
+  <li><strong>Kalır:</strong> satın alımlarınız Google Play hesabınızda durur ve oyunu yeniden yüklediğinizde geri gelir. Silme işlemi para iadesi sağlamaz.</li>
   <li><strong>Reklam verileri:</strong> Google’ın reklam için tuttuğu veriler için Android’de <em>Ayarlar › Google › Reklamlar</em> bölümünden reklam kimliğinizi silebilir veya <a href="https://myadcenter.google.com/">Google Reklam Merkezi</a>’ni kullanabilirsiniz.</li>
 </ul>
 </section>
 
-<section id="en" class="lang-section" lang="en">
+<section id="en" class="lang-section" lang="en" data-title="Data deletion — Spit: Balcony Bandit">
 <h1>Deleting your data</h1>
 <p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>) · Developer: Papixel</p>
+<p class="docs"><a href="./#en">Privacy Policy</a><a href="terms.html#en">Terms of Service</a></p>
 
-<p>The game does not ask you to create an account; your online data is tied to an anonymous player ID. You can delete your data in two ways.</p>
+<p>The game does not ask you to create an account; your online data is tied to an anonymous player ID. You can delete the data on your phone yourself, and the online data by writing to us.</p>
 
 <h2>1. Data on your phone</h2>
-<p>Your settings and the copy of your progress on the phone are deleted at once when you uninstall the game, or on Android under <em>Settings › Apps › Spit: Balcony Bandit › Storage › Clear data</em>.</p>
+<ul>
+  <li>Your settings, the copy of your progress on the phone and your purchase receipts are deleted from the phone at once when you uninstall the game, or on Android under <em>Settings › Apps › Spit: Balcony Bandit › Storage › Clear data</em>.</li>
+  <li>If Android’s backup is on, a backup may remain in your Google account and come back when you reinstall; you can delete it in your Google account’s backup settings.</li>
+  <li>You can delete the saved game in Google Play Games from Play Games settings.</li>
+</ul>
 
 <h2>2. Online data</h2>
 <ol>
   <li>Email <a href="mailto:papixel01@gmail.com?subject=Data%20deletion%20request%20-%20Spit%3A%20Balcony%20Bandit">papixel01@gmail.com</a> with the subject “Data deletion request – Spit: Balcony Bandit”.</li>
-  <li>To help us find your account, tell us your phone model and when you last played.</li>
+  <li>To help us find your record, tell us your phone model, when you last played and, if you bought something, the order number.</li>
   <li>Once we have confirmed the request is yours, it is completed within 30 days and we let you know by email.</li>
 </ol>
 
 <h2>What is deleted and what remains</h2>
 <ul>
-  <li><strong>Deleted:</strong> your anonymous online player ID. Your progress is not kept on a server of ours: delete the copy on the phone as in step 1, and the saved game in Google Play Games from Play Games settings.</li>
-  <li><strong>Not held by us:</strong> purchase data is never sent to our servers. Your purchases stay in your Google Play account and come back when you reinstall. Deleting your data does not refund purchases.</li>
+  <li><strong>Deleted:</strong> your anonymous online player ID and your emails with us (except what the law requires us to keep).</li>
+  <li><strong>Deleted as far as we can find it:</strong> purchase records at Unity, and usage statistics and crash reports in Firebase. These do not contain your name; we have those we can match to you with the details you give deleted. Those we cannot match are deleted when their <a href="./#en-retention">retention period</a> ends.</li>
+  <li><strong>Remains:</strong> your purchases stay in your Google Play account and come back when you reinstall. Deleting your data does not refund purchases.</li>
   <li><strong>Ad data:</strong> for data Google keeps for advertising, delete your advertising ID on Android under <em>Settings › Google › Ads</em>, or use <a href="https://myadcenter.google.com/">Google My Ad Center</a>.</li>
 </ul>
 </section>
 
+<section id="de" class="lang-section" lang="de" data-title="Datenlöschung — Spit: Balcony Bandit">
+<h1>Deine Daten löschen</h1>
+<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>) · Entwickler: Papixel</p>
+<p class="docs"><a href="./#de">Datenschutzerklärung</a><a href="terms.html#de">Nutzungsbedingungen</a></p>
+
+<p>Für das Spiel brauchst du kein Konto; deine Online-Daten hängen an einer anonymen Spieler-ID. Die Daten auf deinem Handy löschst du selbst, die Online-Daten löschen wir, wenn du uns schreibst.</p>
+
+<h2>1. Daten auf deinem Handy</h2>
+<ul>
+  <li>Deine Einstellungen, der auf dem Handy gespeicherte Fortschritt und deine Kaufbelege werden sofort vom Handy gelöscht, wenn du das Spiel deinstallierst oder unter Android <em>Einstellungen › Apps › Spit: Balcony Bandit › Speicher › Daten löschen</em> wählst.</li>
+  <li>Ist die Android-Sicherung eingeschaltet, kann in deinem Google-Konto eine Sicherung bleiben und nach einer Neuinstallation zurückkommen; du kannst sie in den Sicherungseinstellungen deines Google-Kontos löschen.</li>
+  <li>Das gespeicherte Spiel in Google Play Spiele löschst du in den Einstellungen von Play Spiele.</li>
+</ul>
+
+<h2>2. Online-Daten</h2>
+<ol>
+  <li>Schick eine E-Mail mit dem Betreff „Datenlöschung – Spit: Balcony Bandit“ an <a href="mailto:papixel01@gmail.com?subject=Datenl%C3%B6schung%20-%20Spit%3A%20Balcony%20Bandit">papixel01@gmail.com</a>.</li>
+  <li>Damit wir deinen Eintrag finden, nenne dein Handymodell, wann du zuletzt gespielt hast und, falls du etwas gekauft hast, die Bestellnummer.</li>
+  <li>Sobald wir bestätigt haben, dass der Antrag von dir kommt, erledigen wir ihn innerhalb von 30 Tagen und sagen dir per E-Mail Bescheid.</li>
+</ol>
+
+<h2>Was gelöscht wird und was bleibt</h2>
+<ul>
+  <li><strong>Gelöscht:</strong> deine anonyme Online-Spieler-ID und deine E-Mails an uns (außer, was wir gesetzlich aufbewahren müssen).</li>
+  <li><strong>Gelöscht, soweit wir es finden:</strong> Kaufeinträge bei Unity sowie Nutzungsstatistiken und Absturzberichte in Firebase. Sie enthalten deinen Namen nicht; was wir dir mit deinen Angaben zuordnen können, lassen wir löschen. Der Rest wird gelöscht, wenn die <a href="./#de-speicherdauer">Aufbewahrungsdauer</a> endet.</li>
+  <li><strong>Bleibt:</strong> Deine Käufe bleiben in deinem Google-Play-Konto und kommen nach einer Neuinstallation zurück. Durch das Löschen werden Käufe nicht erstattet.</li>
+  <li><strong>Werbedaten:</strong> Für Daten, die Google für Werbung speichert, lösche deine Werbe-ID unter Android in <em>Einstellungen › Google › Werbung</em> oder nutze <a href="https://myadcenter.google.com/">Mein Anzeigen-Center</a> von Google.</li>
+</ul>
+</section>
+
+<section id="es" class="lang-section" lang="es" data-title="Borrado de datos — Spit: Balcony Bandit">
+<h1>Borrar tus datos</h1>
+<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>) · Desarrollador: Papixel</p>
+<p class="docs"><a href="./#es">Política de privacidad</a><a href="terms.html#es">Condiciones del servicio</a></p>
+
+<p>El juego no te pide crear una cuenta; tus datos en línea están vinculados a un ID de jugador anónimo. Los datos de tu teléfono los borras tú; los datos en línea los borramos nosotros si nos escribes.</p>
+
+<h2>1. Datos en tu teléfono</h2>
+<ul>
+  <li>Tus ajustes, la copia de tu progreso en el teléfono y los recibos de tus compras se borran del teléfono al momento cuando desinstalas el juego o, en Android, en <em>Ajustes › Aplicaciones › Spit: Balcony Bandit › Almacenamiento › Borrar datos</em>.</li>
+  <li>Si la copia de seguridad de Android está activada, puede quedar una copia en tu cuenta de Google y volver al reinstalar; puedes borrarla en los ajustes de copia de seguridad de tu cuenta de Google.</li>
+  <li>La partida guardada en Google Play Juegos se borra en los ajustes de Play Juegos.</li>
+</ul>
+
+<h2>2. Datos en línea</h2>
+<ol>
+  <li>Envía un correo a <a href="mailto:papixel01@gmail.com?subject=Borrado%20de%20datos%20-%20Spit%3A%20Balcony%20Bandit">papixel01@gmail.com</a> con el asunto «Borrado de datos – Spit: Balcony Bandit».</li>
+  <li>Para que podamos encontrar tu registro, indica el modelo de tu teléfono, cuándo jugaste por última vez y, si compraste algo, el número de pedido.</li>
+  <li>Cuando hayamos confirmado que la solicitud es tuya, la completamos en un plazo de 30 días y te avisamos por correo.</li>
+</ol>
+
+<h2>Qué se borra y qué queda</h2>
+<ul>
+  <li><strong>Se borra:</strong> tu ID de jugador anónimo y tus correos con nosotros (salvo lo que la ley nos obligue a conservar).</li>
+  <li><strong>Se borra en la medida en que podamos encontrarlo:</strong> los registros de compra de Unity y las estadísticas de uso e informes de fallos de Firebase. No contienen tu nombre; hacemos borrar los que podamos relacionar contigo con los datos que nos des. Los demás se borran al terminar su <a href="./#es-conservacion">plazo de conservación</a>.</li>
+  <li><strong>Queda:</strong> tus compras siguen en tu cuenta de Google Play y vuelven al reinstalar. Borrar tus datos no reembolsa las compras.</li>
+  <li><strong>Datos de anuncios:</strong> para los datos que Google conserva con fines publicitarios, elimina tu ID de publicidad en Android, en <em>Ajustes › Google › Anuncios</em>, o usa <a href="https://myadcenter.google.com/">Mi centro de anuncios</a> de Google.</li>
+</ul>
+</section>
+
+<section id="pt" class="lang-section" lang="pt-BR" data-title="Exclusão de dados — Spit: Balcony Bandit">
+<h1>Apagar seus dados</h1>
+<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>) · Desenvolvedor: Papixel</p>
+<p class="docs"><a href="./#pt">Política de privacidade</a><a href="terms.html#pt">Termos de serviço</a></p>
+
+<p>O jogo não pede que você crie uma conta; seus dados on-line ficam ligados a um ID de jogador anônimo. Os dados do celular você mesmo apaga; os dados on-line nós apagamos quando você nos escreve.</p>
+
+<h2>1. Dados no seu celular</h2>
+<ul>
+  <li>Suas configurações, a cópia do progresso no celular e os recibos das compras são apagados do celular na hora quando você desinstala o jogo ou, no Android, em <em>Configurações › Apps › Spit: Balcony Bandit › Armazenamento › Limpar dados</em>.</li>
+  <li>Se o backup do Android estiver ligado, pode restar um backup na sua conta do Google, que volta quando você reinstala; você pode excluí-lo nas configurações de backup da sua conta do Google.</li>
+  <li>O jogo salvo no Google Play Games é apagado nas configurações do Play Games.</li>
+</ul>
+
+<h2>2. Dados on-line</h2>
+<ol>
+  <li>Envie um e-mail para <a href="mailto:papixel01@gmail.com?subject=Exclus%C3%A3o%20de%20dados%20-%20Spit%3A%20Balcony%20Bandit">papixel01@gmail.com</a> com o assunto “Exclusão de dados – Spit: Balcony Bandit”.</li>
+  <li>Para acharmos seu registro, informe o modelo do celular, quando jogou pela última vez e, se comprou algo, o número do pedido.</li>
+  <li>Depois de confirmar que o pedido é seu, concluímos em até 30 dias e avisamos você por e-mail.</li>
+</ol>
+
+<h2>O que é apagado e o que fica</h2>
+<ul>
+  <li><strong>Apagado:</strong> seu ID de jogador anônimo e seus e-mails conosco (exceto o que a lei nos obriga a guardar).</li>
+  <li><strong>Apagado na medida em que conseguirmos encontrar:</strong> registros de compra na Unity e estatísticas de uso e relatórios de falhas no Firebase. Eles não contêm seu nome; providenciamos a exclusão dos que conseguirmos relacionar a você com as informações que você der. Os demais são apagados quando termina o <a href="./#pt-prazos">prazo de guarda</a>.</li>
+  <li><strong>Fica:</strong> suas compras continuam na sua conta do Google Play e voltam quando você reinstala. Apagar os dados não reembolsa compras.</li>
+  <li><strong>Dados de anúncios:</strong> para os dados que o Google guarda para publicidade, exclua seu ID de publicidade no Android em <em>Configurações › Google › Anúncios</em> ou use a <a href="https://myadcenter.google.com/">Minha Central de Anúncios</a> do Google.</li>
+</ul>
+</section>
+
 </main>
+<script>
+/* Language switch. Everything is in this file; without JavaScript all languages stay visible below each other. */
+(function () {
+  var sections = [].slice.call(document.querySelectorAll('.lang-section'));
+  var links = [].slice.call(document.querySelectorAll('.lang a'));
+  function byId(id) { return sections.filter(function (s) { return s.id === id; })[0]; }
+  function fromHash() {
+    var id = location.hash.slice(1);
+    var target = id && document.getElementById(id);
+    return (target && target.closest('.lang-section')) || byId(id.slice(0, 2).toLowerCase());
+  }
+  function fromBrowser() {
+    var wanted = navigator.languages || [navigator.language || ''];
+    for (var i = 0; i < wanted.length; i++) {
+      var found = byId(String(wanted[i]).slice(0, 2).toLowerCase());
+      if (found) return found;
+    }
+    return byId('en');
+  }
+  function show(section) {
+    sections.forEach(function (s) { s.classList.toggle('on', s === section); });
+    links.forEach(function (a) {
+      if (a.hash === '#' + section.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+    document.documentElement.lang = section.lang;
+    document.title = section.getAttribute('data-title');
+    var inner = location.hash.length > 3 && document.getElementById(location.hash.slice(1));
+    if (inner && section.contains(inner)) inner.scrollIntoView(); else window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', function () { var s = fromHash(); if (s) show(s); });
+  show(fromHash() || fromBrowser());
+})();
+</script>
 </body>
 </html>

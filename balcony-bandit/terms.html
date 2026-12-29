@@ -1,34 +1,45 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kullanım Koşulları / Terms of Service — Tükür: Balkon Belası / Spit: Balcony Bandit</title>
-<!-- Published copy: https://cansuecevit.github.io/papixel-privacy/balcony-bandit/terms.html -->
+<!-- Published copy: https://cansuecevit.github.io/papixel-privacy/balcony-bandit/terms.html. A change in one language belongs in all five. -->
+<script>document.documentElement.className = 'js';</script>
 <style>
-  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fbfaf7; --muted:#5b5b60; --line:#dedbd3; --accent:#b4532a; }
-  @media (prefers-color-scheme: dark) { :root { --fg:#ecebe8; --bg:#18181a; --muted:#a3a2a0; --line:#34343a; --accent:#ec9566; } }
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fbfaf7; --muted:#5b5b60; --line:#dedbd3; --accent:#b4532a; --on-accent:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#ecebe8; --bg:#18181a; --muted:#a3a2a0; --line:#34343a; --accent:#ec9566; --on-accent:#18181a; } }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   main { max-width:760px; margin:0 auto; padding:24px 20px 64px; }
   h1 { font-size:1.6rem; line-height:1.25; margin:0 0 4px; }
   h2 { font-size:1.15rem; margin:1.8rem 0 .4rem; }
+  h3 { font-size:1rem; margin:1.2rem 0 .2rem; }
   p, li { margin:.35rem 0; }
   ol, ul { padding-left:1.25rem; }
-  a { color:var(--accent); }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+  code { font-size:.92em; }
   .meta { color:var(--muted); font-size:.92rem; }
-  .lang { display:flex; flex-wrap:wrap; gap:12px; margin:12px 0 24px; font-size:.95rem; }
+  .docs { display:flex; flex-wrap:wrap; gap:4px 16px; margin:12px 0 20px; font-size:.95rem; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:12px 0; }
+  .lang { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px; font-size:.95rem; }
+  .lang a { min-height:44px; padding:8px 16px; border:1px solid var(--line); border-radius:999px; color:var(--fg); text-decoration:none; display:inline-flex; align-items:center; }
+  .lang a:hover { border-color:var(--accent); }
+  .lang a[aria-current] { background:var(--accent); border-color:var(--accent); color:var(--on-accent); font-weight:600; }
   .lang-section + .lang-section { margin-top:56px; padding-top:24px; border-top:1px solid var(--line); }
+  .js .lang-section { display:none; margin-top:0; padding-top:0; border-top:0; scroll-margin-top:400px; }
+  .js .lang-section.on { display:block; }
 </style>
 </head>
 <body>
 <main>
 
-<nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a><a href="./">Gizlilik Politikası / Privacy Policy</a><a href="delete-account.html">Veri silme / Data deletion</a></nav>
+<nav class="lang" aria-label="Language"><a href="#tr" lang="tr">Türkçe</a><a href="#en" lang="en">English</a><a href="#de" lang="de">Deutsch</a><a href="#es" lang="es">Español</a><a href="#pt" lang="pt-BR">Português</a></nav>
 
-<section id="tr" class="lang-section" lang="tr">
+<section id="tr" class="lang-section" lang="tr" data-title="Kullanım Koşulları — Tükür: Balkon Belası">
 <h1>Kullanım Koşulları</h1>
 <p class="meta">Tükür: Balkon Belası (Android, <code>com.papixel.balconybandit</code>) · Geliştirici: Papixel<br>Son güncelleme: 29 Aralık 2026</p>
+<p class="docs"><a href="./#tr">Gizlilik Politikası</a><a href="delete-account.html#tr">Veri silme</a></p>
 
 <p>Bu Kullanım Koşulları, Papixel tarafından geliştirilen <strong>Tükür: Balkon Belası</strong> mobil oyunu (“Oyun”) için geçerlidir. Oyunu yüklemeniz veya kullanmanız, bu koşulları kabul ettiğiniz anlamına gelir. Koşulları kabul etmiyorsanız Oyunu kullanmamanız gerekir.</p>
 
@@ -61,7 +72,7 @@
   <li><strong>Başlangıç paketi:</strong> ara ve afiş reklamları kapatır, bir tişört ve bir tükürük izi verir. Sınırlı süreyle sunulur; kalan süre Oyunda gösterilir.</li>
   <li><strong>VIP Balkon ve VIP’ye geçiş:</strong> ara ve afiş reklamları kapatır, üç görünüm ve bir rozet verir, Oyunda belirtilen seviyeye kadar kazanılan deneyim puanını (XP) ikiye katlar. Oyun puanına veya iki kişilik oyunun sonucuna etkisi yoktur.</li>
   <li>Ödemeler, <a href="https://play.google.com/about/play-terms/">Google Play Hizmet Şartları</a> kapsamında Google Play tarafından gerçekleştirilir. Papixel, ödeme bilgilerinizi görmez ve saklamaz.</li>
-  <li>Satın almalar Google Play hesabınıza bağlıdır. Oyunu yeniden yüklediğinizde veya yeni bir cihazda “Satın alımları geri yükle” ile geri alabilirsiniz.</li>
+  <li>Satın almalar Google Play hesabınıza bağlıdır. Oyunu yeniden yüklediğinizde veya yeni bir cihazda “Satın alımı geri yükle” ile geri alabilirsiniz.</li>
   <li><strong>İadeler:</strong> İade talepleri, Google Play’in <a href="https://support.google.com/googleplay/answer/2479637?hl=tr">iade politikası</a> çerçevesinde Google Play tarafından değerlendirilir. Satın alma anında teslim edilen dijital içerik olduğundan, yürürlükteki mevzuatın izin verdiği ölçüde, teslimin başlamasından sonra cayma hakkı kullanılamayabilir (Mesafeli Sözleşmeler Yönetmeliği md. 15). Bu koşulların hiçbir hükmü, emredici tüketici mevzuatından doğan haklarınızı sınırlamaz. Satın alma çalışmıyorsa bizimle iletişime geçin; sorun giderilir veya iade sürecinde yardımcı olunur.</li>
 </ul>
 
@@ -91,9 +102,10 @@
 <p>Papixel – <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
 </section>
 
-<section id="en" class="lang-section" lang="en">
+<section id="en" class="lang-section" lang="en" data-title="Terms of Service — Spit: Balcony Bandit">
 <h1>Terms of Service</h1>
 <p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>) · Developer: Papixel<br>Last updated: 29 December 2026</p>
+<p class="docs"><a href="./#en">Privacy Policy</a><a href="delete-account.html#en">Data deletion</a></p>
 
 <p>These terms apply to the <strong>Spit: Balcony Bandit</strong> mobile game (“Game”), developed by Papixel (“we”, “us”). By installing or using the Game, you agree to these terms. If you do not agree, please do not use the Game.</p>
 
@@ -126,7 +138,7 @@
   <li><strong>Starter pack:</strong> turns off interstitial and banner ads and gives a tee and a spit trail. It is offered for a limited time; the time left is shown in the Game.</li>
   <li><strong>VIP Balcony and VIP upgrade:</strong> turn off interstitial and banner ads, give three looks and a badge, and double the experience points (XP) you earn up to the level stated in the Game. They do not affect your score or the result of a two-player game.</li>
   <li>Payments are processed by Google Play under the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a>. We do not see or store your payment details.</li>
-  <li>Purchases are tied to your Google Play account. You can get them back after reinstalling or on a new device with “Restore purchases”.</li>
+  <li>Purchases are tied to your Google Play account. You can get them back after reinstalling or on a new device with “Restore purchase”.</li>
   <li><strong>Refunds:</strong> Refund requests are handled by Google Play under its <a href="https://support.google.com/googleplay/answer/2479637">refund policy</a>. Because the purchase is digital content delivered immediately, the statutory right of withdrawal may not apply once delivery has started, to the extent permitted by applicable law. Nothing in these terms limits your rights under mandatory consumer protection law; if the purchase does not work, contact us and we will fix it or help you get a refund.</li>
 </ul>
 
@@ -156,6 +168,237 @@
 <p>Papixel – <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
 </section>
 
+<section id="de" class="lang-section" lang="de" data-title="Nutzungsbedingungen — Spit: Balcony Bandit">
+<h1>Nutzungsbedingungen</h1>
+<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>) · Entwickler: Papixel<br>Stand: 29. Dezember 2026</p>
+<p class="docs"><a href="./#de">Datenschutzerklärung</a><a href="delete-account.html#de">Datenlöschung</a></p>
+
+<p>Diese Bedingungen gelten für das Handyspiel <strong>Spit: Balcony Bandit</strong> („Spiel“), entwickelt von Papixel („wir“, „uns“). Wenn du das Spiel installierst oder nutzt, stimmst du ihnen zu. Bist du nicht einverstanden, nutze das Spiel bitte nicht.</p>
+
+<h2>1. Wer das Spiel nutzen kann</h2>
+<p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren. Bist du in deinem Land noch nicht volljährig, darfst du das Spiel nur mit Erlaubnis eines Elternteils oder einer sorgeberechtigten Person nutzen und Käufe tätigen.</p>
+
+<h2>2. Inhalt des Spiels</h2>
+<p>Das Spiel ist eine übertriebene, komische Fiktion. Was darin passiert, ist gegenüber echten Menschen unhöflich und vielerorts verboten; bitte lass es im Spiel.</p>
+
+<h2>3. Konto</h2>
+<ul>
+  <li>Du musst kein Konto anlegen. Online-Funktionen können deinem Gerät eine anonyme Spieler-ID zuweisen.</li>
+  <li>Du kannst deine Daten löschen lassen, wie auf der Seite zur <a href="delete-account.html#de">Datenlöschung</a> beschrieben.</li>
+</ul>
+
+<h2>4. Faires Spiel</h2>
+<p>Du verpflichtest dich, nicht</p>
+<ul>
+  <li>zu schummeln, dir mit Bots, veränderten Spielversionen oder Sicherheitslücken unfaire Vorteile zu verschaffen oder Punktzahlen, Fortschritt oder Käufe zu manipulieren;</li>
+  <li>das Spiel oder seine Server anzugreifen, zu überlasten, zurückzuentwickeln oder unbefugt darauf zuzugreifen, außer das Gesetz erlaubt es ausdrücklich;</li>
+  <li>die Zwei-Spieler-Funktion zu nutzen, um andere zu belästigen oder ihren Geräten zu schaden.</li>
+</ul>
+<p>Verstößt du dagegen, können wir den betroffenen Fortschritt zurücksetzen oder die beteiligte Spieler-ID von Online-Funktionen ausschließen.</p>
+
+<h2>5. Käufe</h2>
+<ul>
+  <li>Alle kostenpflichtigen Artikel sind Einmalkäufe. Den Preis siehst du vor dem Kauf im Spiel und auf dem Zahlungsbildschirm von Google Play. Es gibt keine Abos, keine Spielwährung und keine Pakete mit zufälligem Inhalt.</li>
+  <li><strong>Werbung entfernen:</strong> schaltet Vollbild- und Bannerwerbung ab. Belohnungswerbung kannst du weiterhin freiwillig ansehen.</li>
+  <li><strong>Looks und Look-Sets:</strong> ändern nur das Aussehen und haben keinen Einfluss auf deine Punktzahl. Einzeln verkaufte Looks werden auf dem angegebenen Level auch kostenlos freigeschaltet.</li>
+  <li><strong>Starterpaket:</strong> schaltet Vollbild- und Bannerwerbung ab und enthält ein T-Shirt und eine Spuckspur. Es wird nur für begrenzte Zeit angeboten; die verbleibende Zeit steht im Spiel.</li>
+  <li><strong>VIP-Balkon und VIP-Upgrade:</strong> schalten Vollbild- und Bannerwerbung ab, enthalten drei Looks und ein Abzeichen und verdoppeln die Erfahrungspunkte (XP), die du bis zu dem im Spiel genannten Level verdienst. Auf deine Punktzahl oder das Ergebnis einer Zwei-Spieler-Runde haben sie keinen Einfluss.</li>
+  <li>Zahlungen wickelt Google Play nach den <a href="https://play.google.com/about/play-terms/">Nutzungsbedingungen von Google Play</a> ab. Deine Zahlungsdaten sehen und speichern wir nicht.</li>
+  <li>Käufe sind mit deinem Google-Play-Konto verbunden. Nach einer Neuinstallation oder auf einem neuen Gerät holst du sie mit „Kauf wiederherstellen“ zurück.</li>
+  <li><strong>Erstattungen:</strong> Erstattungsanträge bearbeitet Google Play nach seinen <a href="https://support.google.com/googleplay/answer/2479637?hl=de">Erstattungsrichtlinien</a>. Da es sich um digitale Inhalte handelt, die sofort bereitgestellt werden, kann das gesetzliche Widerrufsrecht nach Beginn der Bereitstellung entfallen, soweit das anwendbare Recht dies zulässt. Deine Rechte aus zwingendem Verbraucherschutzrecht bleiben unberührt. Funktioniert ein Kauf nicht, schreib uns; wir beheben das Problem oder helfen dir bei der Erstattung.</li>
+</ul>
+
+<h2>6. Werbung</h2>
+<p>Das Spiel zeigt Werbung von Google AdMob: Banner in Menüs und auf dem Ergebnisbildschirm, in Abständen Vollbildwerbung und Belohnungswerbung, die du selbst startest. Belohnungswerbung musst du nie ansehen. Wie Werbedaten verarbeitet werden, steht in der <a href="./#de">Datenschutzerklärung</a>.</p>
+
+<h2>7. Inhalte und Lizenz</h2>
+<p>Das Spiel mit Code, Grafiken, Tönen und den Namen „Spit: Balcony Bandit“, „Tükür: Balkon Belası“ und „Papixel“ gehört Papixel oder den Lizenzgebern von Papixel. Wir geben dir eine persönliche, nicht ausschließliche, nicht übertragbare und widerrufliche Lizenz, das Spiel auf deinen Geräten privat und nicht kommerziell zu nutzen. Du darfst das Spiel und seine Inhalte nicht kopieren, verkaufen oder verbreiten.</p>
+<p>Wenn du glaubst, dass etwas im Spiel dein Urheberrecht oder ein anderes Recht verletzt, schreib an <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a> und nenne das Werk und dein Recht daran; wir prüfen den Hinweis und entfernen rechtsverletzende Inhalte.</p>
+
+<h2>8. Änderungen und Verfügbarkeit</h2>
+<p>Wir dürfen das Spiel aktualisieren, Funktionen ändern oder entfernen und die Spielbalance anpassen. Wir bemühen uns, das Spiel und seine Online-Funktionen am Laufen zu halten, können aber nicht garantieren, dass sie immer verfügbar oder fehlerfrei sind. Stellen wir das Spiel ein, kündigen wir das nach Möglichkeit vorher im Spiel oder auf dieser Website an.</p>
+
+<h2>9. Haftungsbeschränkung</h2>
+<p>Das Spiel wird „wie besehen“ und „wie verfügbar“ bereitgestellt. Soweit das anwendbare Recht es erlaubt, haften wir nicht für indirekte Schäden oder Folgeschäden und nicht für verlorenen Fortschritt durch Gerätedefekte, das Löschen des Spiels oder seiner Daten oder Ereignisse außerhalb unserer zumutbaren Kontrolle. Eine Haftung, die gesetzlich nicht beschränkt werden kann, insbesondere für Vorsatz und grobe Fahrlässigkeit, bleibt unberührt.</p>
+
+<h2>10. Datenschutz</h2>
+<p>Wie wir Daten erheben und nutzen, steht in der <a href="./#de">Datenschutzerklärung</a>.</p>
+
+<h2>11. Änderungen dieser Bedingungen</h2>
+<p>Wir können diese Bedingungen von Zeit zu Zeit anpassen. Die aktuelle Fassung steht immer mit Datum auf dieser Seite. Wichtige Änderungen kündigen wir im Spiel oder auf dieser Website an. Nutzt du das Spiel danach weiter, stimmst du den geänderten Bedingungen zu.</p>
+
+<h2>12. Anwendbares Recht</h2>
+<p>Es gilt das Recht der Republik Türkei. Der Schutz durch zwingendes Verbraucherrecht des Landes, in dem du lebst, bleibt davon unberührt. Verbraucher in der Türkei können sich an die Verbraucherschiedsstellen oder Verbrauchergerichte wenden.</p>
+
+<h2>13. Kontakt</h2>
+<p>Papixel – <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+</section>
+
+<section id="es" class="lang-section" lang="es" data-title="Condiciones del servicio — Spit: Balcony Bandit">
+<h1>Condiciones del servicio</h1>
+<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>) · Desarrollador: Papixel<br>Última actualización: 29 de diciembre de 2026</p>
+<p class="docs"><a href="./#es">Política de privacidad</a><a href="delete-account.html#es">Borrado de datos</a></p>
+
+<p>Estas condiciones se aplican al juego para móviles <strong>Spit: Balcony Bandit</strong> («Juego»), desarrollado por Papixel («nosotros»). Al instalar o usar el Juego aceptas estas condiciones. Si no estás de acuerdo, no uses el Juego.</p>
+
+<h2>1. Quién puede usar el Juego</h2>
+<p>El Juego no está dirigido a menores de 13 años. Si eres menor de edad en el lugar donde vives, solo puedes usar el Juego y hacer compras con permiso de tu madre, tu padre o tu tutor legal.</p>
+
+<h2>2. Contenido del Juego</h2>
+<p>El Juego es una ficción cómica y exagerada. Hacer a personas reales lo que ocurre en él es una grosería y, en muchos lugares, va contra la ley; déjalo en el Juego.</p>
+
+<h2>3. Cuenta</h2>
+<ul>
+  <li>El Juego no te pide crear una cuenta. Las funciones en línea pueden asignar un ID de jugador anónimo a tu dispositivo.</li>
+  <li>Puedes pedir que se borren tus datos como se explica en la <a href="delete-account.html#es">página de borrado de datos</a>.</li>
+</ul>
+
+<h2>4. Juego limpio</h2>
+<p>Te comprometes a no:</p>
+<ul>
+  <li>hacer trampas, usar bots, versiones modificadas del Juego o fallos de seguridad para obtener una ventaja injusta, ni alterar puntuaciones, progreso o compras;</li>
+  <li>atacar o sobrecargar el Juego o sus servidores, aplicarles ingeniería inversa o intentar acceder a ellos sin autorización, salvo que la ley lo permita expresamente;</li>
+  <li>usar la función de dos jugadores para molestar a otras personas o dañar sus dispositivos.</li>
+</ul>
+<p>Si incumples estas reglas, podemos restablecer el progreso afectado o limitar el acceso de ese ID de jugador a las funciones en línea.</p>
+
+<h2>5. Compras</h2>
+<ul>
+  <li>Todos los artículos de pago son compras únicas. El precio se muestra en el Juego y en la pantalla de pago de Google Play antes de comprar. No hay suscripciones, moneda del juego ni paquetes de contenido aleatorio.</li>
+  <li><strong>Quitar anuncios:</strong> elimina los anuncios a pantalla completa y los banners. Puedes seguir viendo anuncios con recompensa si quieres.</li>
+  <li><strong>Estilos y conjuntos de estilos:</strong> solo cambian el aspecto y no afectan a tu puntuación. Los estilos que se venden sueltos también se desbloquean gratis al llegar al nivel indicado.</li>
+  <li><strong>Pack de inicio:</strong> elimina los anuncios a pantalla completa y los banners e incluye una camiseta y un rastro de escupitajo. Se ofrece por tiempo limitado; el tiempo restante se muestra en el Juego.</li>
+  <li><strong>Balcón VIP y Mejora a VIP:</strong> eliminan los anuncios a pantalla completa y los banners, incluyen tres estilos y una insignia, y duplican los puntos de experiencia (XP) que ganas hasta el nivel indicado en el Juego. No afectan a tu puntuación ni al resultado de una partida de dos jugadores.</li>
+  <li>Los pagos los gestiona Google Play según las <a href="https://play.google.com/about/play-terms/">Condiciones del Servicio de Google Play</a>. No vemos ni guardamos tus datos de pago.</li>
+  <li>Las compras están vinculadas a tu cuenta de Google Play. Al reinstalar el Juego o usar otro dispositivo puedes recuperarlas con «Restaurar compra».</li>
+  <li><strong>Reembolsos:</strong> Google Play tramita las solicitudes según su <a href="https://support.google.com/googleplay/answer/2479637?hl=es">política de reembolsos</a>. Como se trata de contenido digital que se entrega al momento, el derecho legal de desistimiento puede no aplicarse una vez iniciada la entrega, en la medida en que lo permita la ley aplicable. Nada de lo dispuesto aquí limita los derechos que te da la normativa imperativa de protección al consumidor. Si una compra no funciona, escríbenos: lo arreglaremos o te ayudaremos a pedir el reembolso.</li>
+</ul>
+
+<h2>6. Anuncios</h2>
+<p>El Juego muestra anuncios de Google AdMob: banners en los menús y en la pantalla de resultados, anuncios a pantalla completa cada cierto tiempo y anuncios con recompensa que tú decides ver. Nunca es obligatorio ver anuncios con recompensa. En la <a href="./#es">Política de privacidad</a> se explica cómo se tratan los datos de los anuncios.</p>
+
+<h2>7. Contenido y licencia</h2>
+<p>El Juego, incluidos su código, gráficos, sonidos y los nombres «Spit: Balcony Bandit», «Tükür: Balkon Belası» y «Papixel», pertenece a Papixel o a sus licenciantes. Te damos una licencia personal, no exclusiva, intransferible y revocable para usar el Juego en tus dispositivos con fines personales y no comerciales. No puedes copiar, vender ni distribuir el Juego ni su contenido.</p>
+<p>Si crees que algo del Juego infringe tus derechos de autor u otro derecho, escribe a <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a> indicando la obra y tu derecho sobre ella; revisaremos el aviso y retiraremos el contenido infractor.</p>
+
+<h2>8. Cambios y disponibilidad</h2>
+<p>Podemos actualizar el Juego, cambiar o quitar funciones y ajustar el equilibrio del juego. Procuramos que el Juego y sus funciones en línea sigan funcionando, pero no podemos garantizar que estén siempre disponibles o libres de errores. Si decidimos cerrar el Juego, lo anunciaremos antes en el Juego o en este sitio siempre que sea posible.</p>
+
+<h2>9. Limitación de responsabilidad</h2>
+<p>El Juego se ofrece «tal cual» y «según disponibilidad». En la medida en que lo permita la ley aplicable, no respondemos de daños indirectos o consecuentes ni de la pérdida de progreso causada por averías del dispositivo, por borrar el Juego o sus datos o por hechos ajenos a nuestro control razonable. Nada de lo dispuesto aquí limita la responsabilidad que la ley no permite limitar, incluida la derivada de dolo o negligencia grave.</p>
+
+<h2>10. Privacidad</h2>
+<p>En la <a href="./#es">Política de privacidad</a> se explica cómo recogemos y usamos los datos.</p>
+
+<h2>11. Cambios en estas condiciones</h2>
+<p>Podemos actualizar estas condiciones de vez en cuando. La versión vigente se publica siempre en esta página con su fecha. Anunciaremos los cambios importantes en el Juego o en este sitio. Si sigues usando el Juego después de un cambio, aceptas las condiciones actualizadas.</p>
+
+<h2>12. Ley aplicable</h2>
+<p>Estas condiciones se rigen por las leyes de la República de Turquía. Esto no te quita la protección de las normas imperativas de consumo del país donde vives. En Turquía, los consumidores pueden acudir a los comités de arbitraje de consumo o a los tribunales de consumo.</p>
+
+<h2>13. Contacto</h2>
+<p>Papixel – <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+</section>
+
+<section id="pt" class="lang-section" lang="pt-BR" data-title="Termos de serviço — Spit: Balcony Bandit">
+<h1>Termos de serviço</h1>
+<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>) · Desenvolvedor: Papixel<br>Última atualização: 29 de dezembro de 2026</p>
+<p class="docs"><a href="./#pt">Política de privacidade</a><a href="delete-account.html#pt">Exclusão de dados</a></p>
+
+<p>Estes termos valem para o jogo para celular <strong>Spit: Balcony Bandit</strong> (“Jogo”), desenvolvido pela Papixel (“nós”). Ao instalar ou usar o Jogo, você concorda com estes termos. Se não concordar, não use o Jogo.</p>
+
+<h2>1. Quem pode usar o Jogo</h2>
+<p>O Jogo não é voltado a menores de 13 anos. Se você é menor de idade onde mora, só pode usar o Jogo e fazer compras com a permissão da sua mãe, do seu pai ou do responsável legal.</p>
+
+<h2>2. Conteúdo do Jogo</h2>
+<p>O Jogo é uma ficção cômica e exagerada. Fazer com pessoas reais o que acontece nele é falta de educação e, em muitos lugares, contra a lei; deixe isso no Jogo.</p>
+
+<h2>3. Conta</h2>
+<ul>
+  <li>O Jogo não pede que você crie uma conta. Os recursos on-line podem atribuir um ID de jogador anônimo ao seu aparelho.</li>
+  <li>Você pode pedir a exclusão dos seus dados como explicado na <a href="delete-account.html#pt">página de exclusão de dados</a>.</li>
+</ul>
+
+<h2>4. Jogo limpo</h2>
+<p>Você concorda em não:</p>
+<ul>
+  <li>trapacear, usar bots, versões modificadas do Jogo ou falhas de segurança para obter vantagem injusta, nem alterar pontuações, progresso ou compras;</li>
+  <li>atacar ou sobrecarregar o Jogo ou seus servidores, fazer engenharia reversa ou tentar acessá-los sem autorização, salvo quando a lei permitir expressamente;</li>
+  <li>usar o modo de dois jogadores para incomodar outras pessoas ou prejudicar os aparelhos delas.</li>
+</ul>
+<p>Se você descumprir estas regras, podemos zerar o progresso afetado ou restringir o acesso desse ID de jogador aos recursos on-line.</p>
+
+<h2>5. Compras</h2>
+<ul>
+  <li>Todos os itens pagos são compras únicas. O preço aparece no Jogo e na tela de pagamento do Google Play antes da compra. Não há assinaturas, moeda do jogo nem pacotes de conteúdo aleatório.</li>
+  <li><strong>Remover anúncios:</strong> desliga os anúncios em tela cheia e os banners. Você ainda pode assistir a anúncios premiados se quiser.</li>
+  <li><strong>Visuais e conjuntos de visuais:</strong> mudam só a aparência e não afetam sua pontuação. Os visuais vendidos separadamente também são liberados de graça no nível indicado.</li>
+  <li><strong>Pacote inicial:</strong> desliga os anúncios em tela cheia e os banners e inclui uma camiseta e um rastro de cuspe. É oferecido por tempo limitado; o tempo restante aparece no Jogo.</li>
+  <li><strong>Varanda VIP e Upgrade VIP:</strong> desligam os anúncios em tela cheia e os banners, incluem três visuais e um emblema e dobram os pontos de experiência (XP) que você ganha até o nível indicado no Jogo. Não afetam sua pontuação nem o resultado de uma partida de dois jogadores.</li>
+  <li>Os pagamentos são processados pelo Google Play conforme os <a href="https://play.google.com/about/play-terms/">Termos de Serviço do Google Play</a>. Não vemos nem guardamos seus dados de pagamento.</li>
+  <li>As compras ficam ligadas à sua conta do Google Play. Ao reinstalar o Jogo ou trocar de aparelho, você pode recuperá-las com “Restaurar compra”.</li>
+  <li><strong>Reembolsos:</strong> o Google Play analisa os pedidos conforme sua <a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR">política de reembolso</a>. Como se trata de conteúdo digital entregue na hora, o direito legal de arrependimento pode não se aplicar depois de iniciada a entrega, na medida permitida pela lei aplicável. Nada nestes termos limita os direitos que a legislação obrigatória de defesa do consumidor lhe garante. Se uma compra não funcionar, escreva para nós: vamos resolver ou ajudar você com o reembolso.</li>
+</ul>
+
+<h2>6. Anúncios</h2>
+<p>O Jogo mostra anúncios do Google AdMob: banners nos menus e na tela de resultado, anúncios em tela cheia de tempos em tempos e anúncios premiados que você escolhe assistir. Assistir a anúncios premiados nunca é obrigatório. A <a href="./#pt">Política de privacidade</a> explica como os dados dos anúncios são tratados.</p>
+
+<h2>7. Conteúdo e licença</h2>
+<p>O Jogo, incluindo código, gráficos, sons e os nomes “Spit: Balcony Bandit”, “Tükür: Balkon Belası” e “Papixel”, pertence à Papixel ou aos seus licenciadores. Damos a você uma licença pessoal, não exclusiva, intransferível e revogável para usar o Jogo nos seus aparelhos, para fins pessoais e não comerciais. Você não pode copiar, vender nem distribuir o Jogo ou seu conteúdo.</p>
+<p>Se você acha que algo no Jogo viola seu direito autoral ou outro direito, escreva para <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a> indicando a obra e o seu direito sobre ela; analisamos o aviso e removemos o conteúdo irregular.</p>
+
+<h2>8. Mudanças e disponibilidade</h2>
+<p>Podemos atualizar o Jogo, mudar ou remover recursos e ajustar o equilíbrio do jogo. Procuramos manter o Jogo e os recursos on-line funcionando, mas não garantimos que estejam sempre disponíveis ou sem erros. Se decidirmos encerrar o Jogo, avisaremos antes, no Jogo ou neste site, sempre que possível.</p>
+
+<h2>9. Limitação de responsabilidade</h2>
+<p>O Jogo é oferecido “no estado em que se encontra” e “conforme a disponibilidade”. Na medida permitida pela lei aplicável, não respondemos por danos indiretos nem por perda de progresso causada por defeito do aparelho, exclusão do Jogo ou dos dados dele ou fatos fora do nosso controle razoável. Nada nestes termos limita a responsabilidade que a lei não permite limitar, inclusive por dolo ou culpa grave.</p>
+
+<h2>10. Privacidade</h2>
+<p>A <a href="./#pt">Política de privacidade</a> explica como coletamos e usamos os dados.</p>
+
+<h2>11. Mudanças nestes termos</h2>
+<p>Podemos atualizar estes termos de tempos em tempos. A versão atual fica sempre nesta página, com a data. Avisaremos sobre mudanças importantes no Jogo ou neste site. Se você continuar usando o Jogo depois de uma mudança, aceita os termos atualizados.</p>
+
+<h2>12. Lei aplicável</h2>
+<p>Estes termos são regidos pelas leis da República da Turquia. Isso não tira de você a proteção das normas obrigatórias de defesa do consumidor do país onde mora. Na Turquia, consumidores podem recorrer aos comitês de arbitragem de consumo ou aos tribunais de consumo.</p>
+
+<h2>13. Contato</h2>
+<p>Papixel – <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+</section>
+
 </main>
+<script>
+/* Language switch. Everything is in this file; without JavaScript all languages stay visible below each other. */
+(function () {
+  var sections = [].slice.call(document.querySelectorAll('.lang-section'));
+  var links = [].slice.call(document.querySelectorAll('.lang a'));
+  function byId(id) { return sections.filter(function (s) { return s.id === id; })[0]; }
+  function fromHash() {
+    var id = location.hash.slice(1);
+    var target = id && document.getElementById(id);
+    return (target && target.closest('.lang-section')) || byId(id.slice(0, 2).toLowerCase());
+  }
+  function fromBrowser() {
+    var wanted = navigator.languages || [navigator.language || ''];
+    for (var i = 0; i < wanted.length; i++) {
+      var found = byId(String(wanted[i]).slice(0, 2).toLowerCase());
+      if (found) return found;
+    }
+    return byId('en');
+  }
+  function show(section) {
+    sections.forEach(function (s) { s.classList.toggle('on', s === section); });
+    links.forEach(function (a) {
+      if (a.hash === '#' + section.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+    document.documentElement.lang = section.lang;
+    document.title = section.getAttribute('data-title');
+    var inner = location.hash.length > 3 && document.getElementById(location.hash.slice(1));
+    if (inner && section.contains(inner)) inner.scrollIntoView(); else window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', function () { var s = fromHash(); if (s) show(s); });
+  show(fromHash() || fromBrowser());
+})();
+</script>
 </body>
 </html>

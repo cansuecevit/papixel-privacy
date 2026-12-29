@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spit: Balcony Bandit – Papixel</title>
+<meta name="description" content="Spit from the balcony, hit the folks below and don't let Mum catch you! A funny arcade game by Papixel. / Tükür: Balkon Belası, komik bir mahalle oyunu.">
+<link rel="icon" href="../img/balcony-bandit-icon.png">
+<style>
+  :root { --bg: #0d0a1a; --card: #1b1433; --text: #f3f0ff; --muted: #b9b0d9; --accent: #8b5cf6; --gold: #f5b13d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { display: flex; align-items: center; gap: 12px; }
+  header img { width: 56px; height: 56px; border-radius: 12px; }
+  header span { color: var(--muted); font-size: .95rem; }
+  .hero { text-align: center; margin: 40px 0 24px; }
+  .hero img { width: 160px; height: 160px; border-radius: 36px; box-shadow: 0 12px 40px rgba(139, 92, 246, .35); }
+  h1 { font-size: 2rem; margin: 20px 0 4px; }
+  .tagline { color: var(--muted); margin: 0 0 24px; }
+  .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 24px; border-radius: 999px; font-weight: 600; }
+  .btn:hover { filter: brightness(1.1); }
+  section { background: var(--card); border-radius: 16px; padding: 20px 24px; margin-top: 24px; }
+  h2 { font-size: 1.15rem; margin: 0 0 8px; color: var(--gold); }
+  ul { margin: 0; padding-left: 20px; }
+  footer { margin-top: 40px; text-align: center; color: var(--muted); font-size: .9rem; }
+  footer a { color: var(--muted); margin: 0 8px; }
+  .soon { background: transparent; color: var(--gold); border: 2px solid var(--gold); }
+  .soon:hover { filter: none; }
+  .note { color: var(--muted); font-size: .9rem; margin: 12px 0 0; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px; margin-top: 16px; }
+  .shots img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  h2.sub { margin-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="../img/papixel-logo.jpg" alt="Papixel logo">
+    <span>Papixel</span>
+  </header>
+
+  <div class="hero">
+    <img src="../img/balcony-bandit-icon.png" alt="Spit: Balcony Bandit icon">
+    <h1>Spit: Balcony Bandit</h1>
+    <p class="tagline">Spit from the balcony, hit the folks below and don’t let Mum catch you!</p>
+    <!-- ON RELEASE: replace the next line with
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.papixel.balconybandit">Get it on Google Play</a>
+    -->
+    <span class="btn soon">Coming soon to Google Play / Yakında</span>
+  </div>
+
+  <section>
+    <h2>How to play</h2>
+    <ul>
+      <li>Hold the spit button to fill the drop; hold longer and it flies further</li>
+      <li>Slide your finger to aim, lead the walker and let go</li>
+      <li>If someone looks up, duck. Mum is inside too, with her slipper</li>
+      <li>Play solo, with a friend or with a bot</li>
+    </ul>
+    <div class="shots">
+      <img src="../img/balcony-bandit-en-1.jpg" width="960" height="540" loading="lazy" alt="Five hits in a row from the balcony">
+      <img src="../img/balcony-bandit-en-2.jpg" width="960" height="540" loading="lazy" alt="Mum is coming: the suspicion bar is filling up">
+      <img src="../img/balcony-bandit-en-3.jpg" width="960" height="540" loading="lazy" alt="Looking down at the people right below the balcony">
+      <img src="../img/balcony-bandit-en-4.jpg" width="960" height="540" loading="lazy" alt="Two players on one balcony">
+    </div>
+    <p class="note">Free on Android, with ads and optional one-time purchases. Needs an internet connection. Not for children under 13.</p>
+  </section>
+
+  <section lang="tr">
+    <h2>Tükür: Balkon Belası</h2>
+    <p style="margin:0">Balkondan tükür, aşağıdan geçeni tuttur, annene yakalanma! Komik bir mahalle oyunu.</p>
+    <h2 class="sub">Nasıl oynanır</h2>
+    <ul>
+      <li>Tükürük tuşunu basılı tut, damla dolsun; ne kadar uzun doldurursan o kadar uzağa gider</li>
+      <li>Parmağını kaydırıp nişan al, yürüyenin önünü al, bırakınca tükür</li>
+      <li>Biri yukarı bakarsa eğil. Annen de içeride, terliği elinde</li>
+      <li>Tek başına, arkadaşınla ya da botla oyna</li>
+    </ul>
+    <div class="shots">
+      <img src="../img/balcony-bandit-tr-1.jpg" width="960" height="540" loading="lazy" alt="Balkondan üst üste isabet">
+      <img src="../img/balcony-bandit-tr-2.jpg" width="960" height="540" loading="lazy" alt="Annen sesleniyor, şüphe artıyor">
+      <img src="../img/balcony-bandit-tr-3.jpg" width="960" height="540" loading="lazy" alt="Balkonun tam altından geçenlere bakış">
+      <img src="../img/balcony-bandit-tr-4.jpg" width="960" height="540" loading="lazy" alt="Aynı balkonda iki oyuncu">
+    </div>
+    <p class="note">Android’de ücretsiz; reklam ve isteğe bağlı, tek seferlik satın almalar içerir. İnternet bağlantısı gerekir. 13 yaşından küçük çocuklara yönelik değildir.</p>
+  </section>
+
+  <footer>
+    <a href="./">Privacy Policy / Gizlilik Politikası</a>
+    <a href="delete-account.html">Data deletion / Veri silme</a>
+    <a href="terms.html">Terms of Service / Kullanım Koşulları</a>
+    <p>Contact / İletişim: <a href="mailto:papixel01@gmail.com" style="margin:0">papixel01@gmail.com</a></p>
+    <p>© 2026 Papixel</p>
+  </footer>
+</main>
+</body>
+</html>

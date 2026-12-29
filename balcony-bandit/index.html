@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,10 +7,12 @@
 <!--
   Published copy: https://cansuecevit.github.io/papixel-privacy/balcony-bandit/ (repository cansuecevit/papixel-privacy). Keep both in sync.
   The page must be public, not a PDF, and reachable without signing in (Google Play rule).
+  Languages: #tr #en #de #es #pt open a language directly. A change in one language belongs in all five.
 -->
+<script>document.documentElement.className = 'js';</script>
 <style>
-  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fbfaf7; --muted:#5b5b60; --line:#dedbd3; --accent:#b4532a; }
-  @media (prefers-color-scheme: dark) { :root { --fg:#ecebe8; --bg:#18181a; --muted:#a3a2a0; --line:#34343a; --accent:#ec9566; } }
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fbfaf7; --muted:#5b5b60; --line:#dedbd3; --accent:#b4532a; --on-accent:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#ecebe8; --bg:#18181a; --muted:#a3a2a0; --line:#34343a; --accent:#ec9566; --on-accent:#18181a; } }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   main { max-width:760px; margin:0 auto; padding:24px 20px 64px; }
@@ -18,49 +20,56 @@
   h2 { font-size:1.15rem; margin:2rem 0 .4rem; padding-top:.6rem; border-top:1px solid var(--line); }
   h3 { font-size:1rem; margin:1.2rem 0 .2rem; }
   p, li { margin:.35rem 0; }
-  ul { padding-left:1.25rem; }
-  a { color:var(--accent); }
-  .meta { color:var(--muted); font-size:.92rem; }
-  .lang { display:flex; gap:12px; margin:12px 0 24px; font-size:.95rem; }
-  .box { border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:12px 0; }
-  .lang-section + .lang-section { margin-top:56px; }
+  ol, ul { padding-left:1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
   code { font-size:.92em; }
+  .meta { color:var(--muted); font-size:.92rem; }
+  .docs { display:flex; flex-wrap:wrap; gap:4px 16px; margin:12px 0 20px; font-size:.95rem; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:12px 0; }
+  .lang { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px; font-size:.95rem; }
+  .lang a { min-height:44px; padding:8px 16px; border:1px solid var(--line); border-radius:999px; color:var(--fg); text-decoration:none; display:inline-flex; align-items:center; }
+  .lang a:hover { border-color:var(--accent); }
+  .lang a[aria-current] { background:var(--accent); border-color:var(--accent); color:var(--on-accent); font-weight:600; }
+  .lang-section + .lang-section { margin-top:56px; padding-top:24px; border-top:1px solid var(--line); }
+  .js .lang-section { display:none; margin-top:0; padding-top:0; border-top:0; scroll-margin-top:400px; }
+  .js .lang-section.on { display:block; }
 </style>
 </head>
 <body>
 <main>
 
-<nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a><a href="terms.html">Kullanım Koşulları / Terms of Service</a></nav>
+<nav class="lang" aria-label="Language"><a href="#tr" lang="tr">Türkçe</a><a href="#en" lang="en">English</a><a href="#de" lang="de">Deutsch</a><a href="#es" lang="es">Español</a><a href="#pt" lang="pt-BR">Português</a></nav>
 
-<!-- ======================= TÜRKÇE ======================= -->
-<section id="tr" class="lang-section" lang="tr">
-<h1>Gizlilik Politikası</h1>
+<section id="tr" class="lang-section" lang="tr" data-title="Gizlilik Politikası — Tükür: Balkon Belası">
+<h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
 <p class="meta">Tükür: Balkon Belası (Android, <code>com.papixel.balconybandit</code>)<br>Son güncelleme: 29 Aralık 2026</p>
+<p class="docs"><a href="terms.html#tr">Kullanım Koşulları</a><a href="delete-account.html#tr">Veri silme</a></p>
 
 <div class="box">
 <p><strong>Kısaca</strong></p>
 <ul>
   <li>Oyunu hesap açmadan oynarsınız. Adınızı, e-postanızı, telefon numaranızı, rehberinizi, fotoğraflarınızı ve kesin konumunuzu istemeyiz; kamera ve mikrofon kullanılmaz.</li>
   <li>Oyun ücretsizdir ve reklam içerir. İsteğe bağlı, tek seferlik satın almalar vardır; “Reklamları Kaldır”, Başlangıç paketi ve VIP Balkon zorunlu reklamları kapatır.</li>
-  <li>Reklamları sunan Google, reklam kimliği gibi cihaz bilgilerini kullanır. Gerekli olan ülkelerde kişiselleştirilmiş reklamdan önce izninizi isteriz; bu tercihi istediğiniz zaman değiştirebilirsiniz.</li>
-  <li>Oyunu iyileştirmek için anonim kullanım ölçümü ve çökme raporları (Google Firebase) kullanırız. İzin ekranı olan bölgelerde yalnızca izninizle başlar; her yerde <em>Ayarlar › Reklamlar ve gizlilik</em> bölümünden kapatabilirsiniz.</li>
+  <li>Reklamları sunan Google, reklam kimliği gibi cihaz bilgilerini kullanır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de önce izninizi isteriz. Türkiye’de ve diğer ülkelerde kişiselleştirilmiş reklamı telefonunuzun ayarlarından kapatabilirsiniz.</li>
+  <li>Oyunu iyileştirmek için adınızı içermeyen kullanım ölçümü ve çökme raporları (Google Firebase) kullanırız. İzin ekranı olan bölgelerde yalnızca izninizle başlar; diğer ülkelerde bize yazarak itiraz edebilirsiniz.</li>
   <li>Verilerinizi para karşılığında satmayız.</li>
 </ul>
 </div>
 
 <h2>1. Veri sorumlusu</h2>
-<p>Bu politika, Papixel tarafından yayımlanan oyun için geçerlidir. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve AB Genel Veri Koruma Tüzüğü (GDPR) bakımından veri sorumlusu biziz. İletişim: <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+<p>Bu metin, Papixel tarafından yayımlanan oyun için geçerlidir ve 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun (KVKK) 10. maddesindeki aydınlatma metnidir. KVKK ve AB Genel Veri Koruma Tüzüğü (GDPR) bakımından veri sorumlusu Papixel’dir. İletişim: <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
 
 <h2>2. Hangi verileri, neden işliyoruz</h2>
 
 <h3>Cihazınızda kalan oyun verileri</h3>
-<p>Ayarlar (dil, ses, karakter seçimi, kontroller) ve oyun ilerlemesinin bir kopyası telefonunuzda saklanır. Bunlar oyunun çalışması için gereklidir ve uygulamayı sildiğinizde silinir.</p>
+<p>Ayarlar (dil, ses, karakter seçimi, kontroller, iki kişilik oyunda yazdığınız ad), oyun ilerlemesi ve satın alma makbuzlarınız telefonunuzda saklanır; uygulamayı kaldırdığınızda telefondan silinir. Android’in kendi yedeklemesi açıksa telefonunuz bunların bir kopyasını Google hesabınıza yedekleyebilir ve oyunu yeniden yüklediğinizde geri getirebilir; bu yedeği biz görmeyiz.</p>
+<p>Günlük hatırlatmayı açarsanız bildirim telefonunuzda zamanlanır, bunun için hiçbir yere veri gönderilmez.</p>
 
 <h3>Çevrim içi oyuncu kimliği</h3>
-<p>İnternet üzerinden arkadaşla oda kurduğunuzda veya odaya katıldığınızda oyun, Unity Gaming Services üzerinde sizin için <strong>anonim</strong> bir oyuncu kimliği oluşturur. Bu kimlikle birlikte kurulum kimliği, uygulama sürümü, platform ve bağlantı sırasında IP adresiniz işlenir.</p>
+<p>İki kişilik oyun sayfasını açtığınızda oyun, çevrim içi odaların açık olup olmadığını Unity’ye sorar; bu sırada bir kurulum kimliği ve IP adresiniz Unity’ye ulaşır. İnternet üzerinden oda kurduğunuzda veya odaya katıldığınızda Unity Gaming Services üzerinde sizin için <strong>anonim</strong> bir oyuncu kimliği oluşturulur. Anonim, adınızı içermediği anlamına gelir; kimlik kurulumunuza özgüdür. Bu kimlikle birlikte kurulum kimliği, uygulama sürümü, cihaz modeli, işletim sistemi, dil ve bağlantı sırasında IP adresiniz işlenir.</p>
 <ul>
   <li>Amaç: çevrim içi odaları çalıştırmak, çevrim içi özellikleri uzaktan kapatabilmek, kötüye kullanımı önlemek.</li>
-  <li>Hukuki sebep: sözleşmenin ifası (oyunu size sunmak) ve meşru menfaatimiz (güvenlik).</li>
+  <li>Hukuki sebep: sözleşmenin ifası (oyunu size sunmak; KVKK md. 5/2-c) ve meşru menfaatimiz (güvenlik; md. 5/2-f).</li>
 </ul>
 
 <h3>Oyun ilerlemesi</h3>
@@ -70,18 +79,24 @@
 <p>Android sürümü, oyun ilerlemenizi (XP, seviye, görevler, açılan görünümler, albüm ve istatistikler) Google Play Oyunları’nın “kayıtlı oyun” özelliğiyle Google hesabınızda saklar; böylece başka bir telefonda devam edebilirsiniz. Oyun adınızı, e-postanızı veya oturum jetonunuzu okumaz; Play Oyunları SDK’sı oyuncu kimliğinizi bilir.</p>
 <ul>
   <li>Amaç: ilerlemenizi kaybolmayacak şekilde saklamak ve cihazlar arasında taşımak.</li>
-  <li>Hukuki sebep: sözleşmenin ifası (oyunu size sunmak).</li>
+  <li>Hukuki sebep: sözleşmenin ifası (oyunu size sunmak; KVKK md. 5/2-c).</li>
   <li>Silmek için Play Oyunları ayarlarından kayıtlı oyunu silebilir veya bize yazabilirsiniz.</li>
 </ul>
 
 <h3>Arkadaşla oyun</h3>
 <p>Arkadaşınızla oynarken oda kodu, odada görünmesi için yazdığınız ad, oyun içi hareketler ve bağlantı için gereken IP adresleri iki cihaz arasında aktarılır. Aynı Wi-Fi ağındaysanız veriler doğrudan ağ içinde gider; internet üzerinden oynarken bağlantı Unity Relay üzerinden kurulur. Bu adı yalnızca odadaki arkadaşınız görür; gerçek adınızı yazmanız gerekmez. Oyunda sohbet veya sesli konuşma yoktur. Oda kodu oyun bitince geçersiz olur.</p>
+<ul>
+  <li>Amaç: iki telefonu birbirine bağlamak ve oyunu birlikte oynatmak.</li>
+  <li>Hukuki sebep: sözleşmenin ifası (KVKK md. 5/2-c).</li>
+</ul>
 
 <h3>Satın almalar</h3>
-<p>Ödemeyi Google Play alır; kart ve ödeme bilgilerinizi biz görmeyiz. Satın alma yaptığınızda Google Play’den ürün kimliği, sipariş numarası, satın alma jetonu, tarih ve satın alma durumu (iade dahil) bilgileri telefonunuza gelir. Satın almanın gerçek olduğu Google Play’in dijital imzasıyla telefonunuzda kontrol edilir; bu bilgiler bizim sunucumuza gönderilmez.</p>
+<p>Ödemeyi Google Play alır; kart ve ödeme bilgilerinizi biz görmeyiz. Satın alma yaptığınızda Google Play’den ürün kimliği, sipariş numarası, satın alma jetonu, tarih ve satın alma durumu (iade dahil) bilgileri telefonunuza gelir. Satın almanın gerçek olduğu Google Play’in dijital imzasıyla telefonunuzda kontrol edilir; kendi sunucumuz yoktur.</p>
+<p>Oyundaki satın alma işlemi Unity’nin satın alma hizmetiyle çalışır. Bir satın alma başladığında, ödendiğinde, tamamlandığında veya olmadığında bu hizmet Unity’ye bir kayıt gönderir: ürün ve fiyatı, satın alma jetonu ve Google Play makbuzu, Unity kurulum kimliği (çevrim içi oynadıysanız oyuncu kimliği), cihaz modeli, işletim sistemi, dil ayarları, cihazın açılış zamanı ve depolama boyutu, oyunun sürümü ve kurulum zamanı. Adınız, e-postanız ve reklam kimliğiniz bu kayıtta yer almaz.</p>
+<p>Google Play ayrıca satıcı olarak bize sipariş numarasını, ürünü, tarihi, tutarı, cihaz modelini ve alıcının ülkesini, bazen de ilini ve posta kodunu gösterir.</p>
 <ul>
-  <li>Amaç: satın almanın gerçek olduğunu doğrulamak, satın aldığınız ürünü vermek ve geri yüklemek, iade ve itirazları işlemek.</li>
-  <li>Hukuki sebep: sözleşmenin ifası ve hukuki yükümlülüklerimiz.</li>
+  <li>Amaç: satın almanın gerçek olduğunu doğrulamak, satın aldığınız ürünü vermek ve geri yüklemek, iade ve itirazları işlemek, satın alma hatalarını ve gelirleri izlemek.</li>
+  <li>Hukuki sebep: sözleşmenin ifası (KVKK md. 5/2-c), hukuki yükümlülüklerimiz (md. 5/2-ç) ve hizmetin işleyişini izlemek için meşru menfaatimiz (md. 5/2-f).</li>
 </ul>
 
 <h3>Reklamlar</h3>
@@ -92,53 +107,57 @@
   <li>cihaz modeli, işletim sistemi, dil, ekran, bağlantı türü,</li>
   <li>reklam etkileşimleri (gösterim, tıklama, izleme süresi) ve hata/performans bilgileri.</li>
 </ul>
-<p>Amaç: reklam göstermek, aynı reklamın çok sık görünmesini engellemek, reklam sonuçlarını ölçmek ve reklam sahteciliğini önlemek. İzniniz varsa reklamlar ilgi alanlarınıza göre kişiselleştirilebilir.</p>
-<p>Hukuki sebep: kişiselleştirilmiş reklam için <strong>açık rızanız</strong>; kişiselleştirilmemiş reklam ve sahtecilik önleme için meşru menfaatimiz.</p>
+<p>Amaç: reklam göstermek, aynı reklamın çok sık görünmesini engellemek, reklam sonuçlarını ölçmek ve reklam sahteciliğini önlemek. İzin ekranı gösterilen bölgelerde reklamlar yalnızca izin verirseniz ilgi alanlarınıza göre kişiselleştirilir. Türkiye’de ve izin ekranı gösterilmeyen diğer ülkelerde oyun ayrıca izin sormaz; Google, reklam kimliğiniz açıksa reklamları kişiselleştirebilir. Bunu nasıl kapatacağınız 3. bölümde yazar.</p>
+<p>Hukuki sebep: izin ekranı gösterilen bölgelerde kişiselleştirilmiş reklam için <strong>açık rızanız</strong> (GDPR md. 6/1-a); diğer ülkelerde reklam gösterimi, her yerde de kişiselleştirilmemiş reklam ve sahteciliği önleme için meşru menfaatimiz (KVKK md. 5/2-f).</p>
 
 <h3>Kullanım ölçümü ve çökme raporları (Firebase)</h3>
 <p>Oyunun nasıl oynandığını anlamak ve hataları düzeltmek için Google’ın Firebase hizmetlerini (Google Analytics for Firebase ve Crashlytics) kullanırız. Google bu verileri bizim adımıza işler.</p>
 <ul>
-  <li><strong>Neler toplanır:</strong> anonim oyun olayları (oyun türü, seviye, oyun süresi ve puan aralığı, eğitim adımı, reklam, mağaza ve satın alma ekranlarıyla etkileşim, arkadaşla oda kurma sonucu gibi); bu kuruluma özgü rastgele bir uygulama kimliği; cihaz modeli, işletim sistemi ve uygulama sürümü, dil; IP adresinden çıkarılan yaklaşık konum (IP adresiniz Analytics’te kaydedilmez); satın alma olayı (ürün kimliği, adı, fiyatı); oyun çökerse hata kaydı, uygulama durumu ve cihaz bilgisi.</li>
+  <li><strong>Neler toplanır:</strong> adınızı içermeyen oyun olayları (oyun türü, seviye, oyun süresi ve puan aralığı, eğitim adımı, reklam, mağaza ve satın alma ekranlarıyla etkileşim, arkadaşla oda kurma sonucu gibi); bu kuruluma özgü rastgele bir uygulama kimliği; cihaz modeli, işletim sistemi ve uygulama sürümü, dil; IP adresinden çıkarılan yaklaşık konum (IP adresiniz Analytics’te kaydedilmez); satın alma olayı (ürün kimliği, adı, fiyatı); oyun çökerse hata kaydı, uygulama durumu ve cihaz bilgisi.</li>
   <li><strong>Neler toplanmaz:</strong> adınız, takma adınız, oda kodları, oyun içi veya Google Play Oyunları kimlikleri, serbest metin, kesin konum. Reklam kimliği bu ölçüm için kullanılmaz.</li>
   <li><strong>Reklam geliri ölçümü:</strong> gösterilen her reklamın türü, yeri ve AdMob’un bildirdiği tahmini geliri de aynı ölçüme yazılır; hangi reklamın oyunu ne kadar desteklediğini görmek için kullanılır.</li>
   <li>Firebase projemiz AdMob hesabımıza bağlıdır; bu ölçüm verileri AdMob’da reklam gelirini raporlamak ve reklamları iyileştirmek için de kullanılır.</li>
   <li>Amaç: oyunu iyileştirmek, zor bölümleri ve hataları bulmak, çökmeleri düzeltmek.</li>
-  <li>Hukuki sebep: Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de <strong>açık rızanız</strong> (izin ekranı); diğer ülkelerde meşru menfaatimiz; istediğiniz zaman itiraz edebilirsiniz.</li>
+  <li>Hukuki sebep: Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de <strong>açık rızanız</strong> (izin ekranı); Türkiye’de ve diğer ülkelerde meşru menfaatimiz (KVKK md. 5/2-f); istediğiniz zaman itiraz edebilirsiniz.</li>
   <li>Kapatma: izin ekranı olan bölgelerde <em>Ayarlar › Reklamlar ve gizlilik › Reklam izinleri</em>. Diğer ülkelerde oyunda ayrı bir kapatma anahtarı yoktur; itirazınızı papixel01@gmail.com adresine yazabilirsiniz, oyunu kaldırmak da gönderimi durdurur. 0.1.12 öncesi sürümlerdeki anahtardan kapattıysanız kapalı kalır.</li>
   <li>Google Analytics verilerini Google’ın kendi ürünlerini iyileştirmesi için paylaşma seçeneklerini kapalı tuttuk.</li>
 </ul>
 
 <h3>Teknik tanılama (diğer hizmetler)</h3>
-<p>Oyun çökerse veya hata verirse cihaz modeli, işletim sistemi sürümü ve hata kaydı gibi teknik bilgiler Unity’ye ve Google’a (AdMob) da gidebilir. Bunları hataları düzeltmek ve oyunun çalışmasını iyileştirmek için kullanırız (meşru menfaat).</p>
+<p>Oyun Unity oyun motoruyla çalışır. Motorun tanılama özelliği; kurulum ve oturum kimliği, cihaz modeli, işletim sistemi sürümü, başarım (performans) bilgisi ve oyun çökerse hata kaydını Unity’ye gönderebilir. AdMob da kendi hata ve performans bilgilerini Google’a gönderir. Bunlar hataları düzeltmek ve oyunun çalışmasını iyileştirmek için kullanılır. Hukuki sebep: meşru menfaatimiz (KVKK md. 5/2-f).</p>
 
 <h3>Bize yazdığınızda</h3>
-<p>Bize e-posta gönderirseniz e-posta adresinizi ve mesajınızı yalnızca talebinizi yanıtlamak için kullanırız. Oyundaki “Bize ulaşın” sayfasından açılan e-posta taslağının sonuna uygulama sürümü, cihaz modeli ve dil eklenir; göndermeden önce silebilirsiniz.</p>
+<p>Bize e-posta gönderirseniz e-posta adresinizi ve mesajınızı yalnızca talebinizi yanıtlamak için kullanırız. Oyundaki “Bize ulaşın” sayfasından açılan e-posta taslağının sonuna uygulama sürümü, cihaz modeli ve dil eklenir; göndermeden önce silebilirsiniz. Hukuki sebep: talebinizi yanıtlamaktaki meşru menfaatimiz (KVKK md. 5/2-f); satın almalarla ilgili taleplerde sözleşmenin ifası (md. 5/2-c).</p>
+
+<h3>Verileri nasıl topluyoruz</h3>
+<p>Veriler elektronik ortamda; oyun ve içindeki Unity ve Google hizmetleri aracılığıyla tamamen otomatik yollarla, yazdıklarınız (oda adı, e-posta) söz konusu olduğunda da sizin girmenizle toplanır. Reklam kimliğinizi kapatmanız veya ölçüme itiraz etmeniz oyunu oynamanıza engel olmaz. Hakkınızda yalnızca otomatik işlemeye dayanan, hukuki sonuç doğuran bir karar vermeyiz.</p>
 
 <h2>3. Reklam tercihleriniz</h2>
 <ul>
-  <li><strong>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre:</strong> ilk açılışta bir izin ekranı görürsünüz. Seçiminizi oyundaki <em>Ayarlar › Reklamlar ve gizlilik › Reklam izinleri</em> bölümünden istediğiniz zaman değiştirebilirsiniz.</li>
+  <li><strong>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre:</strong> ilk açılışta bir izin ekranı görürsünüz. Seçiminizi, bu ekran sizin için geçerliyse oyundaki <em>Ayarlar › Reklamlar ve gizlilik › Reklam izinleri</em> bölümünden istediğiniz zaman değiştirebilirsiniz.</li>
   <li><strong>Kullanım ölçümü ve çökme raporları:</strong> izin ekranı olan bölgelerde izin vermezseniz veya geri çekerseniz ölçüm yapılmaz. Diğer ülkelerde itiraz için papixel01@gmail.com adresine yazın.</li>
-  <li><strong>Diğer ülkeler:</strong> kişiselleştirilmiş reklamı Android’de <em>Ayarlar › Google › Reklamlar</em> bölümünden reklam kimliğinizi silerek veya sıfırlayarak kapatabilirsiniz. Bu ayar Türkiye’de de geçerlidir.</li>
+  <li><strong>Türkiye ve diğer ülkeler:</strong> kişiselleştirilmiş reklamı Android’de <em>Ayarlar › Google › Reklamlar</em> bölümünden reklam kimliğinizi silerek veya sıfırlayarak kapatabilirsiniz.</li>
   <li>“Reklamları Kaldır”, Başlangıç paketi veya VIP Balkon satın alındığında banner ve tam ekran reklamlar gösterilmez. Ödüllü reklamlar yalnızca siz isterseniz açılır.</li>
   <li>ABD’nin bazı eyaletlerinin yasaları kişiselleştirilmiş reklam için yapılan aktarımı “paylaşım” sayar. Bu paylaşımı yukarıdaki ayarlarla durdurabilirsiniz.</li>
 </ul>
 
 <h2>4. Verileri kimlerle paylaşıyoruz</h2>
-<p>Verileri yalnızca oyunu çalıştırmak için çalıştığımız şirketlerle, bu politikadaki amaçlarla sınırlı olarak paylaşırız:</p>
+<p>Verileri yalnızca oyunu çalıştırmak için çalıştığımız şirketlerle, bu metindeki amaçlarla sınırlı olarak paylaşırız:</p>
 <ul>
-  <li><strong>Unity Technologies</strong> — çevrim içi hizmetler (anonim kimlik, uzaktan ayar, Relay). <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Gizlilik politikası</a></li>
-  <li><strong>Google</strong> — Google Play, Play Oyunları, ödeme, AdMob reklamları, reklam izni ekranı ve Firebase (kullanım ölçümü, çökme raporları). <a href="https://policies.google.com/privacy">Gizlilik politikası</a> · <a href="https://policies.google.com/technologies/partner-sites">Google, ortak uygulamalardaki verileri nasıl kullanır</a></li>
+  <li><strong>Unity Technologies</strong> — çevrim içi oda (anonim kimlik, uzaktan ayar, Relay), satın alma hizmeti ve motor tanılaması. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Gizlilik politikası</a></li>
+  <li><strong>Google</strong> — Google Play (ödeme, güncelleme kontrolü), Play Oyunları bulut kaydı, AdMob reklamları, reklam izni ekranı ve Firebase (kullanım ölçümü, çökme raporları). <a href="https://policies.google.com/privacy">Gizlilik politikası</a> · <a href="https://policies.google.com/technologies/partner-sites">Google, ortak uygulamalardaki verileri nasıl kullanır</a></li>
 </ul>
-<p>Yasal olarak zorunlu olduğumuzda yetkili kamu kurumlarıyla da paylaşabiliriz.</p>
+<p>AdMob, reklam göstermek ve ölçmek için verileri birlikte çalıştığı reklam şirketleriyle paylaşabilir. Yasal olarak zorunlu olduğumuzda yetkili kamu kurumlarıyla da paylaşabiliriz.</p>
 
 <h2>5. Yurt dışına aktarım</h2>
-<p>Yukarıdaki hizmet sağlayıcıların sunucuları ABD, Avrupa Birliği ve başka ülkelerde bulunur; bu yüzden bu politikada sayılan veriler yurt dışına aktarılır. GDPR kapsamındaki aktarımlar sağlayıcıların standart sözleşme maddelerine dayanır.</p>
+<p>Yukarıdaki hizmet sağlayıcıların sunucuları ABD, Avrupa Birliği ve başka ülkelerde bulunur. Bu yüzden 2. bölümde Unity’ye veya Google’a gittiği yazan veriler, orada yazan amaçlarla yurt dışına aktarılır; telefonunuzda kalan veriler aktarılmaz. Türkiye’den yapılan aktarımlar KVKK’nın 9. maddesine tabidir. GDPR kapsamındaki aktarımlar sağlayıcıların standart sözleşme maddelerine dayanır.</p>
 
-<h2>6. Saklama süreleri</h2>
+<h2 id="tr-saklama">6. Saklama süreleri</h2>
 <ul>
   <li>Cihazdaki veriler: uygulamayı silene kadar.</li>
   <li>Anonim oyuncu kimliği: silinmesini isteyene kadar Unity’de tutulur.</li>
   <li>Satın alma kayıtları: Google Play hesabınızda Google tarafından tutulur; telefonunuzdaki kopya uygulamayı silene kadar kalır.</li>
+  <li>Unity’nin satın alma kayıtları: Unity’nin kendi politikasındaki sürelerce. Motor tanılama verileri: Unity’nin belirttiği varsayılan süre 90 gündür.</li>
   <li>Destek yazışmaları: talep kapandıktan sonra en fazla 1 yıl.</li>
   <li>Google’ın reklam için tuttuğu veriler: Google’ın kendi politikasındaki sürelerce.</li>
   <li>Firebase kullanım ölçümü: olay verileri 2 ay, bir kuruluma bağlı kullanıcı düzeyindeki veriler son etkinlikten sonra 14 ay. Çökme raporları: 90 gün.</li>
@@ -146,57 +165,70 @@
 </ul>
 
 <h2>7. Çocuklar</h2>
-<p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamayız. 13 yaşından küçük bir çocuğun oyunu oynadığını ve veri paylaşıldığını düşünüyorsanız bize yazın; verileri sileriz.</p>
+<p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamayız. 13 yaşından küçük bir çocuğun oyunu oynadığını ve veri paylaşıldığını düşünüyorsanız bize yazın; verileri sileriz. Bazı ülkelerde reklam ve ölçüme tek başınıza izin verebilmeniz için daha büyük olmanız gerekir (ör. İspanya’da 14, Almanya’da 16); bu yaşın altındaysanız izin ekranını ebeveyninizle birlikte yanıtlayın.</p>
 
 <h2>8. Güvenlik</h2>
 <p>Çevrim içi hizmetlerle tüm bağlantılar şifrelidir (TLS). Şifre saklamayız; satın almaları Google Play’in dijital imzasıyla cihazda doğrularız; verilere erişimi en az yetki ilkesiyle sınırlarız. Hiçbir sistem tamamen güvenli değildir; bir ihlal olursa yasaların öngördüğü şekilde bildiririz.</p>
 
-<h2>9. Haklarınız</h2>
-<p>KVKK’nın 11. maddesi ve GDPR uyarınca verilerinizin işlenip işlenmediğini öğrenme, bilgi ve kopya isteme, düzeltme, silme, işlemeyi kısıtlama, itiraz etme, verilerinizi taşınabilir biçimde alma ve rızanızı geri çekme haklarına sahipsiniz. Talepleriniz için <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a> adresine yazın; en geç 30 gün içinde yanıt veririz. Talebin size ait olduğunu doğrulamak için ek bilgi isteyebiliriz.</p>
-<p>Ayrıca Kişisel Verileri Koruma Kurulu’na veya AB’de yaşıyorsanız ülkenizin veri koruma otoritesine şikâyette bulunabilirsiniz.</p>
+<h2 id="tr-haklar">9. Haklarınız</h2>
+<p>KVKK’nın 11. maddesine göre bize başvurarak:</p>
+<ul>
+  <li>kişisel verilerinizin işlenip işlenmediğini öğrenebilir, işlenmişse bilgi isteyebilir,</li>
+  <li>işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenebilir,</li>
+  <li>yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilebilir,</li>
+  <li>eksik veya yanlış işlenmişse düzeltilmesini isteyebilir,</li>
+  <li>kanundaki şartlar oluştuğunda silinmesini veya yok edilmesini isteyebilir,</li>
+  <li>düzeltme, silme ve yok etmenin verilerin aktarıldığı üçüncü kişilere bildirilmesini isteyebilir,</li>
+  <li>verilerin yalnızca otomatik sistemlerle analiz edilmesi yüzünden aleyhinize çıkan bir sonuca itiraz edebilir,</li>
+  <li>verileriniz kanuna aykırı işlendiği için zarara uğrarsanız zararın giderilmesini isteyebilirsiniz.</li>
+</ul>
+<p><strong>Nasıl başvurulur:</strong> <a href="mailto:papixel01@gmail.com?subject=KVKK%20ba%C5%9Fvurusu">papixel01@gmail.com</a> adresine “KVKK başvurusu” konulu bir e-posta gönderin. Adınızı, ne istediğinizi ve kaydınızı bulmamıza yarayacak bilgileri (telefon modeli, oyunu en son ne zaman oynadığınız, satın alma varsa sipariş numarası) yazın. Başvurunun size ait olduğunu doğrulamak için ek bilgi isteyebiliriz. En geç 30 gün içinde ücretsiz yanıt veririz; işlem ayrıca bir maliyet gerektirirse Kişisel Verileri Koruma Kurulu’nun tarifesindeki ücret istenebilir.</p>
+<p>Başvurunuzu reddedersek, yanıtımızı yetersiz bulursanız veya süresinde yanıt vermezsek; yanıtı öğrendiğiniz tarihten itibaren 30 gün, her durumda başvurudan itibaren 60 gün içinde Kişisel Verileri Koruma Kurulu’na şikâyette bulunabilirsiniz.</p>
+<p>AB, Birleşik Krallık veya İsviçre’de yaşıyorsanız ayrıca verilerinizin bir kopyasını ve taşınabilir biçimini isteme, işlemeyi kısıtlama, meşru menfaate dayanan işlemeye itiraz etme, verdiğiniz izni istediğiniz zaman geri çekme ve ülkenizin veri koruma otoritesine şikâyet hakkınız vardır. Başka bir ülkede yaşıyorsanız (ör. Brezilya’da LGPD) o ülkenin yasasının verdiği haklar için de aynı adrese yazabilirsiniz.</p>
 
 <h2 id="tr-silme">10. Verilerinizi silme</h2>
 <ul>
-  <li>Oyun telefonunuzda yüklü olsun ya da olmasın, <a href="mailto:papixel01@gmail.com?subject=Veri%20silme%20talebi">papixel01@gmail.com</a> adresine “Veri silme talebi” konulu bir e-posta gönderin. Ayrıntılar: <a href="https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html">https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html</a></li>
+  <li>Oyun telefonunuzda yüklü olsun ya da olmasın, <a href="mailto:papixel01@gmail.com?subject=Veri%20silme%20talebi">papixel01@gmail.com</a> adresine “Veri silme talebi” konulu bir e-posta gönderin. Ayrıntılar: <a href="https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html#tr">https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html</a></li>
 </ul>
 <p>Anonim çevrim içi oyuncu kimliğiniz en geç 30 gün içinde silinir. Silme işlemi para iadesi sağlamaz; satın alımlarınız Google Play hesabınıza bağlı kaldığı için yeniden yüklediğinizde geri yüklenebilir.</p>
 
 <h2>11. Değişiklikler</h2>
-<p>Bu politikayı güncellediğimizde tarihini değiştiririz. Önemli değişiklikleri oyun içinde de duyururuz.</p>
+<p>Bu politikayı güncellediğimizde tarihini değiştiririz. Önemli değişiklikleri oyunda veya bu sayfada duyururuz.</p>
 
 <h2>12. İletişim</h2>
 <p>Papixel<br><a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
 </section>
 
-<!-- ======================= ENGLISH ======================= -->
-<section id="en" class="lang-section" lang="en">
+<section id="en" class="lang-section" lang="en" data-title="Privacy Policy — Spit: Balcony Bandit">
 <h1>Privacy Policy</h1>
 <p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>)<br>Last updated: 29 December 2026</p>
+<p class="docs"><a href="terms.html#en">Terms of Service</a><a href="delete-account.html#en">Data deletion</a></p>
 
 <div class="box">
 <p><strong>In short</strong></p>
 <ul>
   <li>You play without creating an account. We do not ask for your name, email, phone number, contacts, photos or precise location, and the game does not use the camera or microphone.</li>
   <li>The game is free and shows ads. It offers optional one-time purchases; “Remove Ads”, the Starter pack and VIP Balcony turn off forced ads.</li>
-  <li>Google, which serves the ads, uses device data such as the advertising ID. Where the law requires it, we ask for your consent before personalised ads, and you can change your choice at any time.</li>
-  <li>To improve the game we use anonymous usage statistics and crash reports (Google Firebase). In regions with a consent screen they start only with your consent; everywhere you can turn them off under <em>Settings › Ads and privacy</em>.</li>
+  <li>Google, which serves the ads, uses device data such as the advertising ID. In the European Economic Area, the United Kingdom and Switzerland we ask for your consent first. In other countries you can turn off personalised ads in your phone’s settings.</li>
+  <li>To improve the game we use usage statistics that do not contain your name, and crash reports (Google Firebase). In regions with a consent screen they start only with your consent; elsewhere you can object by writing to us.</li>
   <li>We do not sell your data for money.</li>
 </ul>
 </div>
 
 <h2>1. Who we are</h2>
-<p>This policy covers the game published by Papixel. We are the data controller under the EU General Data Protection Regulation (GDPR), the UK GDPR and Turkey’s Law No. 6698 on the Protection of Personal Data (KVKK). Contact: <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+<p>This policy covers the game published by Papixel. Papixel is the data controller under the EU General Data Protection Regulation (GDPR), the UK GDPR and Türkiye’s Law No. 6698 on the Protection of Personal Data (KVKK). Contact: <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
 
 <h2>2. What we process and why</h2>
 
 <h3>Game data kept on your device</h3>
-<p>Settings (language, sound, character, controls) and a copy of your progress are stored on your phone. They are needed for the game to work and are removed when you uninstall it.</p>
+<p>Settings (language, sound, character, controls, the name you typed for two-player games), your progress and your purchase receipts are stored on your phone and are removed from it when you uninstall the game. If Android’s own backup is on, your phone may back up a copy to your Google account and bring it back when you reinstall; we cannot see that backup.</p>
+<p>If you turn on the daily reminder, the notification is scheduled on your phone and nothing is sent anywhere for it.</p>
 
 <h3>Online player ID</h3>
-<p>When you host or join a friend room over the internet, the game creates an <strong>anonymous</strong> player ID for you on Unity Gaming Services. Together with it we process an installation ID, the app version, the platform and, while connected, your IP address.</p>
+<p>When you open the two-player page, the game asks Unity whether online rooms are open; an installation ID and your IP address reach Unity at that moment. When you host or join a room over the internet, an <strong>anonymous</strong> player ID is created for you on Unity Gaming Services. Anonymous means that it does not contain your name; the ID is specific to your installation. Together with it we process the installation ID, the app version, the device model, the operating system, the language and, while connected, your IP address.</p>
 <ul>
   <li>Purpose: running online rooms, switching off online features remotely, and preventing abuse.</li>
-  <li>Legal basis: performance of a contract (providing the game) and our legitimate interest (security).</li>
+  <li>Legal basis: performance of a contract (providing the game; GDPR Art. 6(1)(b)) and our legitimate interest (security; Art. 6(1)(f)).</li>
 </ul>
 
 <h3>Game progress</h3>
@@ -206,18 +238,24 @@
 <p>The Android version keeps your game progress (XP, level, tasks, unlocked looks, album and statistics) in your Google account with Google Play Games’ “saved games” feature, so you can continue on another phone. The game does not read your name, email or sign-in token; the Play Games SDK knows your Play Games player ID.</p>
 <ul>
   <li>Purpose: keeping your progress safe and moving it between devices.</li>
-  <li>Legal basis: performance of a contract (providing the game to you).</li>
+  <li>Legal basis: performance of a contract (providing the game to you; GDPR Art. 6(1)(b)).</li>
   <li>To delete it, remove the saved game in Play Games settings or email us.</li>
 </ul>
 
 <h3>Playing with a friend</h3>
 <p>When you play with a friend, the room code, the name you typed for the room, in-game moves and the IP addresses needed to connect are exchanged between the two devices. On the same Wi-Fi network the data stays on that network; over the internet the connection goes through Unity Relay. Only the friend in your room sees that name; you do not have to use your real one. There is no chat or voice in the game. A room code stops working when the game ends.</p>
+<ul>
+  <li>Purpose: connecting the two phones and letting you play together.</li>
+  <li>Legal basis: performance of a contract (GDPR Art. 6(1)(b)).</li>
+</ul>
 
 <h3>Purchases</h3>
-<p>Google Play takes the payment; we never see your card or payment details. When you buy something the product ID, order number, purchase token, date and purchase status (including refunds) are delivered from Google Play to your phone. The purchase is checked on your phone with Google Play’s digital signature; this data is not sent to our servers.</p>
+<p>Google Play takes the payment; we never see your card or payment details. When you buy something the product ID, order number, purchase token, date and purchase status (including refunds) are delivered from Google Play to your phone. The purchase is checked on your phone with Google Play’s digital signature; we run no server of our own.</p>
+<p>Purchases in the game work through Unity’s purchasing service. When a purchase starts, is paid, is completed or fails, that service sends a record to Unity: the product and its price, the purchase token and the Google Play receipt, the Unity installation ID (and your player ID if you played online), the device model, operating system, language settings, the time the device was started and its storage size, the game’s version and when it was installed. Your name, email and advertising ID are not part of this record.</p>
+<p>As the seller we are also shown the order number, product, date, amount, device model and the buyer’s country, and sometimes state and postal code, by Google Play.</p>
 <ul>
-  <li>Purpose: verifying that the purchase is genuine, granting and restoring what you bought, handling refunds and disputes.</li>
-  <li>Legal basis: performance of a contract and our legal obligations.</li>
+  <li>Purpose: verifying that the purchase is genuine, granting and restoring what you bought, handling refunds and disputes, tracking purchase errors and revenue.</li>
+  <li>Legal basis: performance of a contract (GDPR Art. 6(1)(b)), our legal obligations (Art. 6(1)(c)) and our legitimate interest in monitoring how the service works (Art. 6(1)(f)).</li>
 </ul>
 
 <h3>Ads</h3>
@@ -228,33 +266,36 @@
   <li>device model, operating system, language, screen and connection type,</li>
   <li>ad interactions (impressions, clicks, viewing time) and error and performance data.</li>
 </ul>
-<p>Purpose: showing ads, limiting how often the same ad appears, measuring ad results and preventing ad fraud. With your consent, ads may be personalised to your interests.</p>
-<p>Legal basis: your <strong>consent</strong> for personalised ads; our legitimate interest for non-personalised ads and fraud prevention.</p>
+<p>Purpose: showing ads, limiting how often the same ad appears, measuring ad results and preventing ad fraud. Where a consent screen is shown, ads are personalised to your interests only if you agree. In Türkiye and other countries without a consent screen the game does not ask separately; if your advertising ID is on, Google may personalise ads. Section 3 explains how to turn this off.</p>
+<p>Legal basis: where a consent screen is shown, your <strong>consent</strong> for personalised ads (GDPR Art. 6(1)(a)); our legitimate interest for showing ads in other countries and, everywhere, for non-personalised ads and fraud prevention (Art. 6(1)(f), KVKK Art. 5/2-f).</p>
 
 <h3>Usage statistics and crash reports (Firebase)</h3>
 <p>To understand how the game is played and to fix bugs we use Google’s Firebase services (Google Analytics for Firebase and Crashlytics). Google processes this data on our behalf.</p>
 <ul>
-  <li><strong>What is collected:</strong> anonymous game events (such as game mode, level, play-time and score ranges, tutorial step, interaction with the ad, shop and purchase screens, whether setting up a friend room worked); a random app-instance ID specific to this installation; device model, operating system and app version, language; an approximate location derived from your IP address (your IP address is not logged in Analytics); purchase events (product ID, name, price); and, if the game crashes, an error log, app state and device information.</li>
+  <li><strong>What is collected:</strong> game events that do not contain your name (such as game mode, level, play-time and score ranges, tutorial step, interaction with the ad, shop and purchase screens, whether setting up a friend room worked); a random app-instance ID specific to this installation; device model, operating system and app version, language; an approximate location derived from your IP address (your IP address is not logged in Analytics); purchase events (product ID, name, price); and, if the game crashes, an error log, app state and device information.</li>
   <li><strong>What is not collected:</strong> your name, nickname, room codes, in-game or Google Play Games IDs, free text, precise location. The advertising ID is not used for this measurement.</li>
   <li><strong>Ad revenue measurement:</strong> the format and placement of each ad shown, and the estimated revenue AdMob reports for it, are written to the same statistics, to see which ads support the game and by how much.</li>
   <li>Our Firebase project is linked to our AdMob account, so these statistics are also used in AdMob to report ad revenue and improve ads.</li>
   <li>Purpose: improving the game, finding hard spots and bugs, fixing crashes.</li>
-  <li>Legal basis: your <strong>consent</strong> in the European Economic Area, United Kingdom and Switzerland (the consent screen); elsewhere our legitimate interest; you can object at any time.</li>
+  <li>Legal basis: your <strong>consent</strong> in the European Economic Area, United Kingdom and Switzerland (the consent screen); in Türkiye and elsewhere our legitimate interest (KVKK Art. 5/2-f); you can object at any time.</li>
   <li>Turning it off: where a consent screen applies, <em>Settings › Ads and privacy › Ad privacy choices</em>. Elsewhere the game has no separate off switch; you can send your objection to papixel01@gmail.com, and uninstalling the game also stops it. If you switched it off in a version before 0.1.12, it stays off.</li>
   <li>We keep Google Analytics’ options for sharing data with Google’s own products switched off.</li>
 </ul>
 
 <h3>Technical diagnostics (other services)</h3>
-<p>If the game crashes or hits an error, technical data such as device model, OS version and an error log may also be sent to Unity and to Google (AdMob). We use it to fix bugs and improve how the game runs (legitimate interest).</p>
+<p>The game runs on the Unity engine. The engine’s diagnostics may send Unity an installation and session ID, the device model, the operating system version, performance data and, if the game crashes, an error log. AdMob also sends its own error and performance data to Google. This is used to fix bugs and improve how the game runs. Legal basis: our legitimate interest (GDPR Art. 6(1)(f)).</p>
 
 <h3>When you contact us</h3>
-<p>If you email us, we use your email address and message only to answer your request. The email draft opened from the game’s “Contact us” page ends with the app version, device model and language; you can delete them before sending.</p>
+<p>If you email us, we use your email address and message only to answer your request. The email draft opened from the game’s “Contact us” page ends with the app version, device model and language; you can delete them before sending. Legal basis: our legitimate interest in answering you (GDPR Art. 6(1)(f)); for requests about purchases, performance of a contract (Art. 6(1)(b)).</p>
+
+<h3>How we collect data</h3>
+<p>Data is collected electronically and fully automatically by the game and the Unity and Google services in it, and, for what you type (room name, email), by you entering it. Turning off your advertising ID or objecting to the statistics does not stop you from playing. We make no decisions about you with legal effect based only on automated processing.</p>
 
 <h2>3. Your ad choices</h2>
 <ul>
-  <li><strong>European Economic Area, United Kingdom and Switzerland:</strong> you see a consent screen at first launch. You can change your choice at any time under <em>Settings › Ads and privacy › Ad privacy choices</em> in the game.</li>
+  <li><strong>European Economic Area, United Kingdom and Switzerland:</strong> you see a consent screen at first launch. If that screen applies to you, you can change your choice at any time under <em>Settings › Ads and privacy › Ad privacy choices</em> in the game.</li>
   <li><strong>Usage statistics and crash reports:</strong> where a consent screen applies, nothing is measured until you consent, and withdrawing stops it. Elsewhere, write to papixel01@gmail.com to object.</li>
-  <li><strong>Elsewhere:</strong> you can turn off personalised ads on Android under <em>Settings › Google › Ads</em> by deleting or resetting your advertising ID.</li>
+  <li><strong>Türkiye and other countries:</strong> you can turn off personalised ads on Android under <em>Settings › Google › Ads</em> by deleting or resetting your advertising ID.</li>
   <li>After buying “Remove Ads”, the Starter pack or VIP Balcony, no banners or full-screen ads are shown. Rewarded ads only play when you ask for one.</li>
   <li>Some US state laws treat data passed on for personalised advertising as “sharing” or “targeted advertising”. You can opt out with the settings above.</li>
 </ul>
@@ -262,19 +303,20 @@
 <h2>4. Who we share data with</h2>
 <p>We share data only with the companies we use to run the game, and only for the purposes in this policy:</p>
 <ul>
-  <li><strong>Unity Technologies</strong> — online services (anonymous sign-in, remote settings, Relay). <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Privacy policy</a></li>
-  <li><strong>Google</strong> — Google Play, Play Games, payments, AdMob ads, the ad consent screen and Firebase (usage statistics, crash reports). <a href="https://policies.google.com/privacy">Privacy policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+  <li><strong>Unity Technologies</strong> — online rooms (anonymous sign-in, remote settings, Relay), the purchasing service and engine diagnostics. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Privacy policy</a></li>
+  <li><strong>Google</strong> — Google Play (payments, update check), Play Games cloud save, AdMob ads, the ad consent screen and Firebase (usage statistics, crash reports). <a href="https://policies.google.com/privacy">Privacy policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
 </ul>
-<p>We may also disclose data to public authorities when the law requires it.</p>
+<p>To show and measure ads, AdMob may share data with the advertising companies it works with. We may also disclose data to public authorities when the law requires it.</p>
 
 <h2>5. International transfers</h2>
-<p>The servers of the providers above are in the United States, the European Union and other countries, so the data listed in this policy is transferred abroad. Transfers covered by the GDPR rely on the providers’ standard contractual clauses.</p>
+<p>The servers of the providers above are in the United States, the European Union and other countries. The data that section 2 says goes to Unity or Google is therefore transferred abroad for the purposes given there; data that stays on your phone is not. Transfers from Türkiye are subject to Article 9 of the KVKK. Transfers covered by the GDPR rely on the providers’ standard contractual clauses.</p>
 
-<h2>6. How long we keep data</h2>
+<h2 id="en-retention">6. How long we keep data</h2>
 <ul>
   <li>Data on your device: until you uninstall the game.</li>
   <li>Anonymous player ID: kept by Unity until you ask us to delete it.</li>
   <li>Purchase records: kept by Google in your Google Play account; the copy on your phone stays until you uninstall the game.</li>
+  <li>Unity’s purchase records: as set out in Unity’s own policy. Engine diagnostics: 90 days, the default Unity states.</li>
   <li>Support emails: at most 1 year after the request is closed.</li>
   <li>Data Google holds for advertising: as set out in Google’s own policy.</li>
   <li>Firebase usage statistics: event data 2 months; user-level data tied to an installation 14 months after last activity. Crash reports: 90 days.</li>
@@ -282,28 +324,551 @@
 </ul>
 
 <h2>7. Children</h2>
-<p>The game is not directed at children under 13, and we do not knowingly collect personal data from them. If you believe a child under 13 has played and data was shared, write to us and we will delete it.</p>
+<p>The game is not directed at children under 13, and we do not knowingly collect personal data from them. If you believe a child under 13 has played and data was shared, write to us and we will delete it. In some countries you have to be older to agree to ads and statistics on your own (for example 14 in Spain, 16 in Germany); if you are younger, answer the consent screen together with a parent.</p>
 
 <h2>8. Security</h2>
 <p>All connections to online services are encrypted (TLS). We store no passwords, verify purchases on the device with Google Play’s digital signature and limit access to data on a least-privilege basis. No system is perfectly secure; if a breach happens we will report it as the law requires.</p>
 
-<h2>9. Your rights</h2>
-<p>Under the GDPR and Article 11 of the KVKK you may ask whether we process your data, get information about it and a copy of it, have it corrected or erased, restrict or object to processing, receive it in a portable format and withdraw your consent. Write to <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a>; we answer within 30 days. To confirm the request is yours, we may ask for more details.</p>
-<p>You can also complain to your local data protection authority, or in Turkey to the Personal Data Protection Board (KVKK).</p>
+<h2 id="en-rights">9. Your rights</h2>
+<p>Under Article 11 of the KVKK you can ask us:</p>
+<ul>
+  <li>whether your personal data is processed, and for information if it is,</li>
+  <li>why it is processed and whether it is used for that purpose,</li>
+  <li>which third parties, in Türkiye or abroad, it is transferred to,</li>
+  <li>to correct data that is incomplete or wrong,</li>
+  <li>to erase or destroy it when the conditions in the law are met,</li>
+  <li>to tell the third parties that received the data about a correction or erasure,</li>
+  <li>to review a result against you that comes only from automated analysis,</li>
+  <li>to compensate you if unlawful processing has caused you damage.</li>
+</ul>
+<p><strong>How to apply:</strong> email <a href="mailto:papixel01@gmail.com?subject=Data%20request">papixel01@gmail.com</a> with the subject “Data request”. Tell us your name, what you want and what helps us find your record (phone model, when you last played, the order number if you bought something). To confirm the request is yours, we may ask for more details. We answer free of charge within 30 days; if a request causes an extra cost, the fee in the tariff of the Turkish Personal Data Protection Board may be charged where the KVKK applies.</p>
+<p>If we refuse your request, if you find our answer insufficient or if we do not answer in time, you can complain to the Personal Data Protection Board in Türkiye within 30 days of learning our answer and in any case within 60 days of your request.</p>
+<p>If you live in the EU, the United Kingdom or Switzerland, you also have the right to a copy of your data and to receive it in a portable format, to restrict processing, to object to processing based on legitimate interest, to withdraw your consent at any time and to complain to your country’s data protection authority. If you live in another country (for example Brazil, under the LGPD), write to the same address to use the rights its law gives you.</p>
 
 <h2 id="en-delete">10. Deleting your data</h2>
 <ul>
-  <li>Whether or not the game is still installed, email <a href="mailto:papixel01@gmail.com?subject=Data%20deletion%20request">papixel01@gmail.com</a> with the subject “Data deletion request”. Details: <a href="https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html">https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html</a></li>
+  <li>Whether or not the game is still installed, email <a href="mailto:papixel01@gmail.com?subject=Data%20deletion%20request">papixel01@gmail.com</a> with the subject “Data deletion request”. Details: <a href="https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html#en">https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html</a></li>
 </ul>
 <p>Your anonymous online player ID is deleted within 30 days. Deleting your data does not refund purchases; your purchases stay tied to your Google Play account and can be restored when you reinstall.</p>
 
 <h2>11. Changes</h2>
-<p>When we update this policy we change the date above. We also announce important changes in the game.</p>
+<p>When we update this policy we change the date above. We announce important changes in the game or on this page.</p>
 
 <h2>12. Contact</h2>
 <p>Papixel<br><a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
 </section>
 
+<section id="de" class="lang-section" lang="de" data-title="Datenschutzerklärung — Spit: Balcony Bandit">
+<h1>Datenschutzerklärung</h1>
+<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>)<br>Stand: 29. Dezember 2026</p>
+<p class="docs"><a href="terms.html#de">Nutzungsbedingungen</a><a href="delete-account.html#de">Datenlöschung</a></p>
+
+<div class="box">
+<p><strong>Kurz gesagt</strong></p>
+<ul>
+  <li>Du spielst ohne Konto. Wir fragen nicht nach deinem Namen, deiner E-Mail-Adresse, Telefonnummer, deinen Kontakten, Fotos oder deinem genauen Standort. Kamera und Mikrofon benutzt das Spiel nicht.</li>
+  <li>Das Spiel ist kostenlos und zeigt Werbung. Es gibt freiwillige Einmalkäufe; „Werbung entfernen“, das Starterpaket und der VIP-Balkon schalten Pflichtwerbung ab.</li>
+  <li>Google liefert die Werbung aus und nutzt dafür Gerätedaten wie die Werbe-ID. Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz fragen wir dich vorher um Einwilligung. In anderen Ländern kannst du personalisierte Werbung in den Einstellungen deines Handys abschalten.</li>
+  <li>Um das Spiel zu verbessern, nutzen wir Nutzungsstatistiken ohne deinen Namen und Absturzberichte (Google Firebase). In Regionen mit Einwilligungsabfrage beginnen sie nur mit deiner Einwilligung; anderswo kannst du widersprechen, indem du uns schreibst.</li>
+  <li>Wir verkaufen deine Daten nicht gegen Geld.</li>
+</ul>
+</div>
+
+<h2>1. Wer wir sind</h2>
+<p>Diese Erklärung gilt für das von Papixel veröffentlichte Spiel. Papixel ist Verantwortlicher im Sinne der EU-Datenschutz-Grundverordnung (DSGVO), der UK GDPR und des türkischen Gesetzes Nr. 6698 zum Schutz personenbezogener Daten (KVKK). Kontakt: <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+
+<h2>2. Was wir verarbeiten und warum</h2>
+
+<h3>Spieldaten, die auf deinem Gerät bleiben</h3>
+<p>Einstellungen (Sprache, Ton, Figur, Steuerung, der Name, den du für Zwei-Spieler-Runden eingibst), dein Fortschritt und deine Kaufbelege werden auf deinem Handy gespeichert und dort gelöscht, wenn du das Spiel deinstallierst. Ist die Android-Sicherung eingeschaltet, kann dein Handy eine Kopie in deinem Google-Konto sichern und nach einer Neuinstallation zurückholen; diese Sicherung sehen wir nicht.</p>
+<p>Wenn du die tägliche Erinnerung einschaltest, wird sie auf deinem Handy geplant. Dafür werden keine Daten verschickt.</p>
+
+<h3>Online-Spieler-ID</h3>
+<p>Wenn du die Zwei-Spieler-Seite öffnest, fragt das Spiel bei Unity nach, ob Online-Räume offen sind; dabei erhält Unity eine Installations-ID und deine IP-Adresse. Wenn du über das Internet einen Raum öffnest oder einem beitrittst, wird für dich bei Unity Gaming Services eine <strong>anonyme</strong> Spieler-ID angelegt. Anonym heißt, dass sie deinen Namen nicht enthält; die ID gehört zu deiner Installation. Zusammen mit ihr verarbeiten wir die Installations-ID, die App-Version, das Gerätemodell, das Betriebssystem, die Sprache und während der Verbindung deine IP-Adresse.</p>
+<ul>
+  <li>Zweck: Online-Räume betreiben, Online-Funktionen aus der Ferne abschalten können, Missbrauch verhindern.</li>
+  <li>Rechtsgrundlage: Vertragserfüllung (Bereitstellung des Spiels; Art. 6 Abs. 1 lit. b DSGVO) und unser berechtigtes Interesse (Sicherheit; Art. 6 Abs. 1 lit. f DSGVO).</li>
+</ul>
+
+<h3>Spielfortschritt</h3>
+<p>Erfahrungspunkte (XP), Level, Aufgaben, freigeschaltete Looks und Spielstatistiken. Sie liegen auf deinem Handy (die Cloud-Speicherung über Play Spiele steht im nächsten Abschnitt) und werden nicht an einen eigenen Server von uns geschickt.</p>
+
+<h3>Google Play Spiele (Cloud-Speicherung)</h3>
+<p>Die Android-Version speichert deinen Spielfortschritt (XP, Level, Aufgaben, freigeschaltete Looks, Album und Statistiken) mit der Funktion „Gespeicherte Spiele“ von Google Play Spiele in deinem Google-Konto, damit du auf einem anderen Handy weiterspielen kannst. Das Spiel liest weder deinen Namen noch deine E-Mail-Adresse oder dein Anmelde-Token; das SDK von Play Spiele kennt deine Play-Spiele-ID.</p>
+<ul>
+  <li>Zweck: deinen Fortschritt sichern und auf andere Geräte mitnehmen.</li>
+  <li>Rechtsgrundlage: Vertragserfüllung (Bereitstellung des Spiels; Art. 6 Abs. 1 lit. b DSGVO).</li>
+  <li>Zum Löschen entfernst du das gespeicherte Spiel in den Einstellungen von Play Spiele oder schreibst uns.</li>
+</ul>
+
+<h3>Zu zweit spielen</h3>
+<p>Wenn du mit jemandem zusammen spielst, werden der Raumcode, der von dir für den Raum eingegebene Name, die Spielzüge und die für die Verbindung nötigen IP-Adressen zwischen den beiden Geräten ausgetauscht. Im selben WLAN bleiben die Daten in diesem Netz; über das Internet läuft die Verbindung über Unity Relay. Den Namen sieht nur die andere Person im Raum; du musst nicht deinen echten Namen nehmen. Es gibt weder Chat noch Sprachfunktion. Ein Raumcode verfällt, wenn das Spiel endet.</p>
+<ul>
+  <li>Zweck: die beiden Handys verbinden und das gemeinsame Spiel ermöglichen.</li>
+  <li>Rechtsgrundlage: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).</li>
+</ul>
+
+<h3>Käufe</h3>
+<p>Die Zahlung nimmt Google Play entgegen; deine Karten- und Zahlungsdaten sehen wir nie. Bei einem Kauf übermittelt Google Play die Produkt-ID, die Bestellnummer, das Kauf-Token, das Datum und den Kaufstatus (auch Erstattungen) an dein Handy. Der Kauf wird auf deinem Handy anhand der digitalen Signatur von Google Play geprüft; einen eigenen Server betreiben wir nicht.</p>
+<p>Käufe im Spiel laufen über den Kaufdienst von Unity. Wenn ein Kauf beginnt, bezahlt, abgeschlossen oder nicht abgeschlossen wird, schickt dieser Dienst einen Eintrag an Unity: Produkt und Preis, Kauf-Token und Google-Play-Beleg, die Unity-Installations-ID (und deine Spieler-ID, wenn du online gespielt hast), Gerätemodell, Betriebssystem, Spracheinstellungen, Startzeit und Speichergröße des Geräts sowie Version und Installationszeitpunkt des Spiels. Dein Name, deine E-Mail-Adresse und deine Werbe-ID gehören nicht dazu.</p>
+<p>Als Verkäufer sehen wir bei Google Play außerdem Bestellnummer, Produkt, Datum, Betrag, Gerätemodell und das Land der kaufenden Person, manchmal auch Bundesland und Postleitzahl.</p>
+<ul>
+  <li>Zweck: Echtheit des Kaufs prüfen, Gekauftes freischalten und wiederherstellen, Erstattungen und Beanstandungen bearbeiten, Kauffehler und Einnahmen nachverfolgen.</li>
+  <li>Rechtsgrundlage: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO), unsere rechtlichen Pflichten (lit. c) und unser berechtigtes Interesse, die Funktion des Dienstes zu überwachen (lit. f).</li>
+</ul>
+
+<h3>Werbung</h3>
+<p>Werbung erscheint in Menüs und auf dem Ergebnisbildschirm (Banner), alle paar Runden zwischen zwei Runden (Vollbild) und nur auf deinen Wunsch als Belohnungswerbung, die die Aufgaben-XP einer Runde verdoppelt. Während des Spielens erscheint keine Werbung. Google AdMob liefert die Werbung aus; sie stammt von Google und von Werbetreibenden, mit denen Google arbeitet. Google kann dabei erheben:</p>
+<ul>
+  <li>die Android-Werbe-ID und die App Set ID,</li>
+  <li>deine IP-Adresse und den daraus abgeleiteten ungefähren Standort (Land, Region, Stadt),</li>
+  <li>Gerätemodell, Betriebssystem, Sprache, Bildschirm und Verbindungsart,</li>
+  <li>Interaktionen mit Werbung (Einblendungen, Klicks, Ansehdauer) sowie Fehler- und Leistungsdaten.</li>
+</ul>
+<p>Zweck: Werbung anzeigen, zu häufige Wiederholungen derselben Anzeige begrenzen, Werbeergebnisse messen und Werbebetrug verhindern. Wo eine Einwilligungsabfrage erscheint, wird Werbung nur mit deiner Zustimmung auf deine Interessen zugeschnitten. In der Türkei und in anderen Ländern ohne Einwilligungsabfrage fragt das Spiel nicht gesondert; ist deine Werbe-ID eingeschaltet, kann Google die Werbung personalisieren. Wie du das abschaltest, steht in Abschnitt 3.</p>
+<p>Rechtsgrundlage: wo eine Einwilligungsabfrage erscheint, deine <strong>Einwilligung</strong> für personalisierte Werbung (Art. 6 Abs. 1 lit. a DSGVO); unser berechtigtes Interesse für Werbung in anderen Ländern sowie überall für nicht personalisierte Werbung und Betrugsvorbeugung (Art. 6 Abs. 1 lit. f DSGVO, Art. 5/2-f KVKK).</p>
+
+<h3>Nutzungsstatistiken und Absturzberichte (Firebase)</h3>
+<p>Um zu verstehen, wie das Spiel gespielt wird, und um Fehler zu beheben, nutzen wir die Firebase-Dienste von Google (Google Analytics for Firebase und Crashlytics). Google verarbeitet diese Daten in unserem Auftrag.</p>
+<ul>
+  <li><strong>Was erhoben wird:</strong> Spielereignisse ohne deinen Namen (etwa Spielmodus, Level, Bereiche von Spieldauer und Punktzahl, Tutorial-Schritt, Umgang mit Werbe-, Shop- und Kaufbildschirmen, ob ein Raum zustande kam); eine zufällige App-Instanz-ID nur für diese Installation; Gerätemodell, Betriebssystem und App-Version, Sprache; ein aus der IP-Adresse abgeleiteter ungefährer Standort (die IP-Adresse selbst wird in Analytics nicht gespeichert); Kaufereignisse (Produkt-ID, Name, Preis); und bei einem Absturz ein Fehlerprotokoll, der Zustand der App und Geräteinformationen.</li>
+  <li><strong>Was nicht erhoben wird:</strong> dein Name, dein Spitzname, Raumcodes, IDs aus dem Spiel oder aus Google Play Spiele, Freitext, genauer Standort. Die Werbe-ID wird für diese Messung nicht verwendet.</li>
+  <li><strong>Messung der Werbeeinnahmen:</strong> Format und Platzierung jeder gezeigten Anzeige und der von AdMob gemeldete geschätzte Erlös fließen in dieselben Statistiken ein, damit wir sehen, welche Werbung das Spiel wie stark trägt.</li>
+  <li>Unser Firebase-Projekt ist mit unserem AdMob-Konto verknüpft; die Statistiken werden deshalb auch in AdMob genutzt, um Werbeeinnahmen auszuweisen und Werbung zu verbessern.</li>
+  <li>Zweck: das Spiel verbessern, schwierige Stellen und Fehler finden, Abstürze beheben.</li>
+  <li>Rechtsgrundlage: im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz deine <strong>Einwilligung</strong> (Einwilligungsabfrage); in der Türkei und anderswo unser berechtigtes Interesse (Art. 5/2-f KVKK); du kannst jederzeit widersprechen.</li>
+  <li>Abschalten: wo eine Einwilligungsabfrage gilt, unter <em>Einstellungen › Werbung und Datenschutz › Werbe-Datenschutz</em>. Anderswo hat das Spiel keinen eigenen Schalter; schick deinen Widerspruch an papixel01@gmail.com. Auch das Deinstallieren beendet die Übertragung. Wer sie in einer Version vor 0.1.12 ausgeschaltet hat, bei dem bleibt sie aus.</li>
+  <li>Die Google-Analytics-Optionen zur Weitergabe von Daten an Googles eigene Produkte haben wir ausgeschaltet gelassen.</li>
+</ul>
+
+<h3>Technische Diagnose (andere Dienste)</h3>
+<p>Das Spiel läuft mit der Unity-Engine. Deren Diagnosefunktion kann eine Installations- und Sitzungs-ID, das Gerätemodell, die Version des Betriebssystems, Leistungsdaten und bei einem Absturz ein Fehlerprotokoll an Unity schicken. Auch AdMob schickt eigene Fehler- und Leistungsdaten an Google. Das dient dazu, Fehler zu beheben und das Spiel zu verbessern. Rechtsgrundlage: unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO).</p>
+
+<h3>Wenn du uns schreibst</h3>
+<p>Wenn du uns eine E-Mail schickst, nutzen wir deine E-Mail-Adresse und deine Nachricht nur, um dir zu antworten. Der E-Mail-Entwurf, den die Kontaktseite im Spiel öffnet, endet mit App-Version, Gerätemodell und Sprache; du kannst das vor dem Senden löschen. Rechtsgrundlage: unser berechtigtes Interesse, dir zu antworten (Art. 6 Abs. 1 lit. f DSGVO); bei Fragen zu Käufen die Vertragserfüllung (lit. b).</p>
+
+<h3>Wie wir Daten erheben</h3>
+<p>Daten werden elektronisch und vollautomatisch durch das Spiel und die darin enthaltenen Dienste von Unity und Google erhoben; was du selbst schreibst (Raumname, E-Mail), gibst du ein. Wenn du deine Werbe-ID abschaltest oder den Statistiken widersprichst, kannst du trotzdem weiterspielen. Wir treffen keine Entscheidungen mit rechtlicher Wirkung für dich, die allein auf automatisierter Verarbeitung beruhen.</p>
+
+<h2>3. Deine Wahl bei Werbung</h2>
+<ul>
+  <li><strong>Europäischer Wirtschaftsraum, Vereinigtes Königreich und Schweiz:</strong> Beim ersten Start siehst du eine Einwilligungsabfrage. Gilt sie für dich, kannst du deine Wahl jederzeit im Spiel unter <em>Einstellungen › Werbung und Datenschutz › Werbe-Datenschutz</em> ändern.</li>
+  <li><strong>Nutzungsstatistiken und Absturzberichte:</strong> Wo eine Einwilligungsabfrage gilt, wird erst nach deiner Zustimmung gemessen, und ein Widerruf beendet die Messung. Anderswo schreib an papixel01@gmail.com, um zu widersprechen.</li>
+  <li><strong>Türkei und andere Länder:</strong> Personalisierte Werbung kannst du unter Android in <em>Einstellungen › Google › Werbung</em> abschalten, indem du deine Werbe-ID löschst oder zurücksetzt.</li>
+  <li>Nach dem Kauf von „Werbung entfernen“, Starterpaket oder VIP-Balkon erscheinen weder Banner noch Vollbildwerbung. Belohnungswerbung läuft nur, wenn du sie startest.</li>
+  <li>Einige US-Bundesstaaten werten die Weitergabe für personalisierte Werbung als „sharing“ oder „targeted advertising“. Mit den Einstellungen oben kannst du dem widersprechen.</li>
+</ul>
+
+<h2>4. Mit wem wir Daten teilen</h2>
+<p>Wir teilen Daten nur mit den Unternehmen, die wir für den Betrieb des Spiels nutzen, und nur für die hier genannten Zwecke:</p>
+<ul>
+  <li><strong>Unity Technologies</strong> — Online-Räume (anonyme Anmeldung, Ferneinstellungen, Relay), Kaufdienst und Engine-Diagnose. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Datenschutzerklärung</a></li>
+  <li><strong>Google</strong> — Google Play (Zahlung, Prüfung auf Updates), Cloud-Speicherung über Play Spiele, AdMob-Werbung, Einwilligungsabfrage und Firebase (Nutzungsstatistiken, Absturzberichte). <a href="https://policies.google.com/privacy">Datenschutzerklärung</a> · <a href="https://policies.google.com/technologies/partner-sites">Wie Google Daten aus Partner-Apps verwendet</a></li>
+</ul>
+<p>Um Werbung anzuzeigen und zu messen, kann AdMob Daten mit den Werbeunternehmen teilen, mit denen es arbeitet. Wenn das Gesetz es verlangt, können wir Daten auch an Behörden weitergeben.</p>
+
+<h2>5. Übermittlung ins Ausland</h2>
+<p>Die Server der genannten Anbieter stehen in den USA, in der Europäischen Union und in anderen Ländern. Die Daten, die laut Abschnitt 2 an Unity oder Google gehen, werden deshalb zu den dort genannten Zwecken ins Ausland übermittelt; Daten, die auf deinem Handy bleiben, nicht. Übermittlungen aus der Türkei unterliegen Artikel 9 KVKK. Übermittlungen, die unter die DSGVO fallen, stützen sich auf die Standardvertragsklauseln der Anbieter.</p>
+
+<h2 id="de-speicherdauer">6. Wie lange wir Daten aufbewahren</h2>
+<ul>
+  <li>Daten auf deinem Gerät: bis du das Spiel deinstallierst.</li>
+  <li>Anonyme Spieler-ID: Unity bewahrt sie auf, bis du uns um Löschung bittest.</li>
+  <li>Kaufunterlagen: Google bewahrt sie in deinem Google-Play-Konto auf; die Kopie auf deinem Handy bleibt bis zur Deinstallation.</li>
+  <li>Kaufeinträge bei Unity: so lange, wie es die Datenschutzerklärung von Unity vorsieht. Engine-Diagnose: 90 Tage, die von Unity genannte Standarddauer.</li>
+  <li>Support-E-Mails: höchstens 1 Jahr nach Abschluss der Anfrage.</li>
+  <li>Daten, die Google für Werbung speichert: so lange, wie es die Datenschutzerklärung von Google vorsieht.</li>
+  <li>Firebase-Nutzungsstatistiken: Ereignisdaten 2 Monate; nutzerbezogene Daten einer Installation 14 Monate nach der letzten Aktivität. Absturzberichte: 90 Tage.</li>
+  <li>Gespeichertes Spiel in Play Spiele: in deinem Google-Konto, bis du es löschst oder das Konto geschlossen wird.</li>
+</ul>
+
+<h2>7. Kinder</h2>
+<p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren, und wir erheben wissentlich keine personenbezogenen Daten von ihnen. Wenn du glaubst, dass ein Kind unter 13 gespielt hat und Daten übermittelt wurden, schreib uns; wir löschen sie. In manchen Ländern musst du älter sein, um Werbung und Statistiken allein zuzustimmen (zum Beispiel 14 in Spanien, 16 in Deutschland); bist du jünger, beantworte die Einwilligungsabfrage zusammen mit einem Elternteil.</p>
+
+<h2>8. Sicherheit</h2>
+<p>Alle Verbindungen zu Online-Diensten sind verschlüsselt (TLS). Wir speichern keine Passwörter, prüfen Käufe auf dem Gerät anhand der digitalen Signatur von Google Play und beschränken den Zugriff auf Daten auf das Nötigste. Kein System ist vollkommen sicher; kommt es zu einer Datenpanne, melden wir sie, wie es das Gesetz verlangt.</p>
+
+<h2 id="de-rechte">9. Deine Rechte</h2>
+<p>Wenn du in der EU, im Vereinigten Königreich oder in der Schweiz lebst, hast du das Recht auf Auskunft und eine Kopie deiner Daten, auf Berichtigung, Löschung und Einschränkung der Verarbeitung, auf Erhalt deiner Daten in einem übertragbaren Format, auf <strong>Widerspruch</strong> gegen eine Verarbeitung aufgrund berechtigter Interessen und darauf, deine Einwilligung jederzeit zu widerrufen. Du kannst dich außerdem bei der Datenschutzbehörde deines Landes beschweren.</p>
+<p>Nach Artikel 11 KVKK kannst du uns fragen beziehungsweise von uns verlangen:</p>
+<ul>
+  <li>ob deine personenbezogenen Daten verarbeitet werden, und wenn ja, Auskunft darüber,</li>
+  <li>wozu sie verarbeitet und ob sie dafür verwendet werden,</li>
+  <li>an welche Dritten in der Türkei oder im Ausland sie übermittelt werden,</li>
+  <li>unvollständige oder falsche Daten zu berichtigen,</li>
+  <li>sie zu löschen oder zu vernichten, wenn die gesetzlichen Voraussetzungen vorliegen,</li>
+  <li>die Dritten, die Daten erhalten haben, über Berichtigung oder Löschung zu informieren,</li>
+  <li>ein für dich nachteiliges Ergebnis zu überprüfen, das allein auf automatisierter Auswertung beruht,</li>
+  <li>dir einen Schaden zu ersetzen, der durch rechtswidrige Verarbeitung entstanden ist.</li>
+</ul>
+<p><strong>So stellst du einen Antrag:</strong> Schreib an <a href="mailto:papixel01@gmail.com?subject=Datenschutzanfrage">papixel01@gmail.com</a> mit dem Betreff „Datenschutzanfrage“. Nenne deinen Namen, dein Anliegen und alles, womit wir deinen Eintrag finden (Handymodell, wann du zuletzt gespielt hast, bei Käufen die Bestellnummer). Um sicherzugehen, dass der Antrag von dir kommt, können wir nachfragen. Wir antworten kostenlos innerhalb von 30 Tagen; verursacht ein Antrag zusätzliche Kosten, kann dort, wo das KVKK gilt, die Gebühr nach dem Tarif der türkischen Datenschutzbehörde anfallen.</p>
+<p>Lehnen wir deinen Antrag ab, findest du unsere Antwort unzureichend oder antworten wir nicht rechtzeitig, kannst du dich innerhalb von 30 Tagen nach Kenntnis unserer Antwort, spätestens aber 60 Tage nach deinem Antrag, beim türkischen Datenschutzrat (Kişisel Verileri Koruma Kurulu) beschweren. Lebst du in einem anderen Land (zum Beispiel in Brasilien, wo das LGPD gilt), schreib an dieselbe Adresse, um die Rechte nach dem dortigen Gesetz zu nutzen.</p>
+
+<h2 id="de-loeschen">10. Deine Daten löschen</h2>
+<ul>
+  <li>Egal, ob das Spiel noch installiert ist: Schick eine E-Mail mit dem Betreff „Datenlöschung“ an <a href="mailto:papixel01@gmail.com?subject=Datenl%C3%B6schung">papixel01@gmail.com</a>. Einzelheiten: <a href="https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html#de">https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html</a></li>
+</ul>
+<p>Deine anonyme Online-Spieler-ID wird innerhalb von 30 Tagen gelöscht. Durch das Löschen werden Käufe nicht erstattet; sie bleiben mit deinem Google-Play-Konto verbunden und lassen sich nach einer Neuinstallation wiederherstellen.</p>
+
+<h2>11. Änderungen</h2>
+<p>Wenn wir diese Erklärung ändern, ändern wir das Datum oben. Wichtige Änderungen kündigen wir im Spiel oder auf dieser Seite an.</p>
+
+<h2>12. Kontakt</h2>
+<p>Papixel<br><a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+</section>
+
+<section id="es" class="lang-section" lang="es" data-title="Política de privacidad — Spit: Balcony Bandit">
+<h1>Política de privacidad</h1>
+<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>)<br>Última actualización: 29 de diciembre de 2026</p>
+<p class="docs"><a href="terms.html#es">Condiciones del servicio</a><a href="delete-account.html#es">Borrado de datos</a></p>
+
+<div class="box">
+<p><strong>En resumen</strong></p>
+<ul>
+  <li>Juegas sin crear una cuenta. No te pedimos tu nombre, correo electrónico, número de teléfono, contactos, fotos ni ubicación exacta, y el juego no usa la cámara ni el micrófono.</li>
+  <li>El juego es gratis y muestra anuncios. Hay compras únicas opcionales; «Quitar anuncios», el Pack de inicio y el Balcón VIP eliminan los anuncios obligatorios.</li>
+  <li>Google, que sirve los anuncios, usa datos del dispositivo como el ID de publicidad. En el Espacio Económico Europeo, el Reino Unido y Suiza te pedimos antes tu consentimiento. En otros países puedes desactivar los anuncios personalizados en los ajustes de tu teléfono.</li>
+  <li>Para mejorar el juego usamos estadísticas de uso que no contienen tu nombre e informes de fallos (Google Firebase). En las regiones con pantalla de consentimiento solo empiezan si lo aceptas; en las demás puedes oponerte escribiéndonos.</li>
+  <li>No vendemos tus datos a cambio de dinero.</li>
+</ul>
+</div>
+
+<h2>1. Quiénes somos</h2>
+<p>Esta política se aplica al juego publicado por Papixel. Papixel es el responsable del tratamiento según el Reglamento General de Protección de Datos de la UE (RGPD), el RGPD del Reino Unido y la Ley turca n.º 6698 de protección de datos personales (KVKK). Contacto: <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+
+<h2>2. Qué datos tratamos y por qué</h2>
+
+<h3>Datos del juego que se quedan en tu dispositivo</h3>
+<p>Los ajustes (idioma, sonido, personaje, controles, el nombre que escribes para jugar entre dos), tu progreso y los recibos de tus compras se guardan en tu teléfono y se borran de él al desinstalar el juego. Si la copia de seguridad de Android está activada, tu teléfono puede guardar una copia en tu cuenta de Google y recuperarla al reinstalar; nosotros no vemos esa copia.</p>
+<p>Si activas el recordatorio diario, la notificación se programa en tu teléfono y para ello no se envía ningún dato.</p>
+
+<h3>ID de jugador en línea</h3>
+<p>Al abrir la página de dos jugadores, el juego pregunta a Unity si las salas en línea están abiertas; en ese momento Unity recibe un ID de instalación y tu dirección IP. Cuando creas una sala por internet o entras en una, se crea para ti un ID de jugador <strong>anónimo</strong> en Unity Gaming Services. Anónimo significa que no contiene tu nombre; el ID corresponde a tu instalación. Junto con él tratamos el ID de instalación, la versión de la aplicación, el modelo del dispositivo, el sistema operativo, el idioma y, durante la conexión, tu dirección IP.</p>
+<ul>
+  <li>Finalidad: hacer funcionar las salas en línea, poder desactivar a distancia las funciones en línea y evitar abusos.</li>
+  <li>Base jurídica: ejecución de un contrato (ofrecerte el juego; art. 6.1.b del RGPD) y nuestro interés legítimo (seguridad; art. 6.1.f).</li>
+</ul>
+
+<h3>Progreso del juego</h3>
+<p>Puntos de experiencia (XP), nivel, tareas, estilos desbloqueados y estadísticas del juego. Se guardan en tu teléfono (el guardado en la nube de Play Juegos se explica a continuación) y no se envían a ningún servidor nuestro.</p>
+
+<h3>Google Play Juegos (guardado en la nube)</h3>
+<p>La versión para Android guarda tu progreso (XP, nivel, tareas, estilos desbloqueados, álbum y estadísticas) en tu cuenta de Google con la función de partidas guardadas de Google Play Juegos, para que puedas continuar en otro teléfono. El juego no lee tu nombre, tu correo ni tu token de inicio de sesión; el SDK de Play Juegos conoce tu ID de jugador de Play Juegos.</p>
+<ul>
+  <li>Finalidad: conservar tu progreso y llevarlo de un dispositivo a otro.</li>
+  <li>Base jurídica: ejecución de un contrato (ofrecerte el juego; art. 6.1.b del RGPD).</li>
+  <li>Para borrarlo, elimina la partida guardada en los ajustes de Play Juegos o escríbenos.</li>
+</ul>
+
+<h3>Jugar entre dos</h3>
+<p>Cuando juegas con otra persona, los dos dispositivos intercambian el código de la sala, el nombre que escribiste para la sala, los movimientos del juego y las direcciones IP necesarias para conectarse. En la misma red wifi los datos se quedan en esa red; por internet la conexión pasa por Unity Relay. Ese nombre solo lo ve la persona que está en tu sala; no hace falta que uses el tuyo real. En el juego no hay chat ni voz. El código de la sala deja de funcionar cuando termina la partida.</p>
+<ul>
+  <li>Finalidad: conectar los dos teléfonos y hacer posible la partida en común.</li>
+  <li>Base jurídica: ejecución de un contrato (art. 6.1.b del RGPD).</li>
+</ul>
+
+<h3>Compras</h3>
+<p>El pago lo cobra Google Play; nunca vemos los datos de tu tarjeta ni de tu pago. Cuando compras algo, Google Play envía a tu teléfono el ID del producto, el número de pedido, el token de compra, la fecha y el estado de la compra (incluidos los reembolsos). La compra se comprueba en tu teléfono con la firma digital de Google Play; no tenemos ningún servidor propio.</p>
+<p>Las compras del juego funcionan con el servicio de compras de Unity. Cuando una compra empieza, se paga, se completa o falla, ese servicio envía un registro a Unity: el producto y su precio, el token de compra y el recibo de Google Play, el ID de instalación de Unity (y tu ID de jugador si has jugado en línea), el modelo del dispositivo, el sistema operativo, los ajustes de idioma, la hora de encendido y el tamaño de almacenamiento del dispositivo, la versión del juego y cuándo se instaló. Tu nombre, tu correo y tu ID de publicidad no forman parte de ese registro.</p>
+<p>Como vendedores, Google Play también nos muestra el número de pedido, el producto, la fecha, el importe, el modelo del dispositivo y el país de quien compra, y a veces la provincia o estado y el código postal.</p>
+<ul>
+  <li>Finalidad: comprobar que la compra es auténtica, entregar y restaurar lo que has comprado, gestionar reembolsos y reclamaciones, y seguir los errores de compra y los ingresos.</li>
+  <li>Base jurídica: ejecución de un contrato (art. 6.1.b del RGPD), nuestras obligaciones legales (art. 6.1.c) y nuestro interés legítimo en supervisar el funcionamiento del servicio (art. 6.1.f).</li>
+</ul>
+
+<h3>Anuncios</h3>
+<p>Los anuncios aparecen en los menús y en la pantalla de resultados (banner), cada cierto número de partidas entre una y otra (pantalla completa) y, solo si tú quieres, como anuncio con recompensa que duplica la XP de tareas de una partida. Mientras juegas no se muestran anuncios. Los sirve Google AdMob y proceden de Google y de los anunciantes con los que trabaja. Google puede recoger:</p>
+<ul>
+  <li>el ID de publicidad de Android y el App Set ID,</li>
+  <li>tu dirección IP y la ubicación aproximada que se deduce de ella (país, región, ciudad),</li>
+  <li>modelo del dispositivo, sistema operativo, idioma, pantalla y tipo de conexión,</li>
+  <li>interacciones con los anuncios (impresiones, clics, tiempo de visionado) y datos de errores y rendimiento.</li>
+</ul>
+<p>Finalidad: mostrar anuncios, limitar la repetición del mismo anuncio, medir los resultados y evitar el fraude publicitario. Donde se muestra una pantalla de consentimiento, los anuncios se personalizan según tus intereses solo si lo aceptas. En Turquía y en otros países sin esa pantalla el juego no lo pregunta aparte; si tu ID de publicidad está activado, Google puede personalizar los anuncios. En el apartado 3 se explica cómo desactivarlo.</p>
+<p>Base jurídica: donde se muestra una pantalla de consentimiento, tu <strong>consentimiento</strong> para los anuncios personalizados (art. 6.1.a del RGPD); nuestro interés legítimo para mostrar anuncios en otros países y, en todas partes, para los anuncios no personalizados y la prevención del fraude (art. 6.1.f del RGPD, art. 5/2-f de la KVKK).</p>
+
+<h3>Estadísticas de uso e informes de fallos (Firebase)</h3>
+<p>Para entender cómo se juega y corregir errores usamos los servicios Firebase de Google (Google Analytics for Firebase y Crashlytics). Google trata estos datos por cuenta nuestra.</p>
+<ul>
+  <li><strong>Qué se recoge:</strong> eventos del juego que no contienen tu nombre (como el modo de juego, el nivel, intervalos de duración y puntuación, el paso del tutorial, la interacción con las pantallas de anuncios, tienda y compra, o si se pudo crear una sala); un ID de instancia de la aplicación aleatorio y propio de esta instalación; modelo del dispositivo, sistema operativo, versión de la aplicación e idioma; una ubicación aproximada deducida de tu dirección IP (la dirección IP no se registra en Analytics); eventos de compra (ID, nombre y precio del producto); y, si el juego falla, un registro del error, el estado de la aplicación e información del dispositivo.</li>
+  <li><strong>Qué no se recoge:</strong> tu nombre, tu apodo, los códigos de sala, los ID del juego o de Google Play Juegos, texto libre ni ubicación exacta. El ID de publicidad no se usa para esta medición.</li>
+  <li><strong>Medición de ingresos por anuncios:</strong> el formato y la posición de cada anuncio mostrado y los ingresos estimados que comunica AdMob se guardan en las mismas estadísticas, para ver qué anuncios sostienen el juego y en qué medida.</li>
+  <li>Nuestro proyecto de Firebase está vinculado a nuestra cuenta de AdMob, así que estas estadísticas también se usan en AdMob para informar de los ingresos y mejorar los anuncios.</li>
+  <li>Finalidad: mejorar el juego, encontrar partes difíciles y errores, y corregir fallos.</li>
+  <li>Base jurídica: en el Espacio Económico Europeo, el Reino Unido y Suiza, tu <strong>consentimiento</strong> (pantalla de consentimiento); en Turquía y en los demás países, nuestro interés legítimo (art. 5/2-f de la KVKK); puedes oponerte en cualquier momento.</li>
+  <li>Cómo desactivarlo: donde se aplica la pantalla de consentimiento, en <em>Ajustes › Anuncios y privacidad › Privacidad de anuncios</em>. En los demás países el juego no tiene un interruptor propio; envía tu oposición a papixel01@gmail.com. Desinstalar el juego también detiene el envío. Si lo desactivaste en una versión anterior a la 0.1.12, sigue desactivado.</li>
+  <li>Mantenemos desactivadas las opciones de Google Analytics para compartir datos con los productos propios de Google.</li>
+</ul>
+
+<h3>Diagnóstico técnico (otros servicios)</h3>
+<p>El juego funciona con el motor Unity. El diagnóstico del motor puede enviar a Unity un ID de instalación y de sesión, el modelo del dispositivo, la versión del sistema operativo, datos de rendimiento y, si el juego falla, un registro del error. AdMob también envía a Google sus propios datos de errores y rendimiento. Sirve para corregir errores y mejorar el funcionamiento del juego. Base jurídica: nuestro interés legítimo (art. 6.1.f del RGPD).</p>
+
+<h3>Cuando nos escribes</h3>
+<p>Si nos envías un correo, usamos tu dirección y tu mensaje solo para responderte. El borrador que abre la página de contacto del juego termina con la versión de la aplicación, el modelo del dispositivo y el idioma; puedes borrarlos antes de enviarlo. Base jurídica: nuestro interés legítimo en responderte (art. 6.1.f del RGPD); en consultas sobre compras, la ejecución de un contrato (art. 6.1.b).</p>
+
+<h3>Cómo recogemos los datos</h3>
+<p>Los datos se recogen por medios electrónicos y de forma totalmente automática a través del juego y de los servicios de Unity y Google que incluye; lo que escribes tú (nombre de la sala, correo) lo introduces tú. Desactivar tu ID de publicidad u oponerte a las estadísticas no te impide jugar. No tomamos decisiones con efectos jurídicos sobre ti basadas únicamente en un tratamiento automatizado.</p>
+
+<h2>3. Tus opciones sobre los anuncios</h2>
+<ul>
+  <li><strong>Espacio Económico Europeo, Reino Unido y Suiza:</strong> en el primer inicio ves una pantalla de consentimiento. Si se te aplica, puedes cambiar tu elección cuando quieras en <em>Ajustes › Anuncios y privacidad › Privacidad de anuncios</em> dentro del juego.</li>
+  <li><strong>Estadísticas de uso e informes de fallos:</strong> donde se aplica la pantalla de consentimiento no se mide nada hasta que lo aceptas, y retirar el consentimiento lo detiene. En los demás países, escribe a papixel01@gmail.com para oponerte.</li>
+  <li><strong>Turquía y otros países:</strong> puedes desactivar los anuncios personalizados en Android, en <em>Ajustes › Google › Anuncios</em>, eliminando o restableciendo tu ID de publicidad.</li>
+  <li>Tras comprar «Quitar anuncios», el Pack de inicio o el Balcón VIP no se muestran banners ni anuncios a pantalla completa. Los anuncios con recompensa solo se reproducen si los pides.</li>
+  <li>Las leyes de algunos estados de EE. UU. consideran «sharing» o «targeted advertising» la cesión de datos para publicidad personalizada. Puedes oponerte con los ajustes anteriores.</li>
+</ul>
+
+<h2>4. Con quién compartimos los datos</h2>
+<p>Solo compartimos datos con las empresas que usamos para que el juego funcione y solo para los fines de esta política:</p>
+<ul>
+  <li><strong>Unity Technologies</strong> — salas en línea (inicio de sesión anónimo, configuración remota, Relay), servicio de compras y diagnóstico del motor. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Política de privacidad</a></li>
+  <li><strong>Google</strong> — Google Play (pagos, comprobación de actualizaciones), guardado en la nube de Play Juegos, anuncios de AdMob, pantalla de consentimiento y Firebase (estadísticas de uso, informes de fallos). <a href="https://policies.google.com/privacy">Política de privacidad</a> · <a href="https://policies.google.com/technologies/partner-sites">Cómo usa Google los datos de las aplicaciones que utilizan sus servicios</a></li>
+</ul>
+<p>Para mostrar y medir anuncios, AdMob puede compartir datos con las empresas de publicidad con las que trabaja. También podemos comunicar datos a las autoridades públicas cuando la ley lo exija.</p>
+
+<h2>5. Transferencias internacionales</h2>
+<p>Los servidores de estos proveedores están en Estados Unidos, la Unión Europea y otros países. Por eso, los datos que según el apartado 2 llegan a Unity o a Google se transfieren al extranjero para los fines indicados allí; los datos que se quedan en tu teléfono, no. Las transferencias desde Turquía están sujetas al artículo 9 de la KVKK. Las transferencias cubiertas por el RGPD se basan en las cláusulas contractuales tipo de los proveedores.</p>
+
+<h2 id="es-conservacion">6. Cuánto tiempo conservamos los datos</h2>
+<ul>
+  <li>Datos en tu dispositivo: hasta que desinstalas el juego.</li>
+  <li>ID de jugador anónimo: Unity lo conserva hasta que nos pidas que lo borremos.</li>
+  <li>Registros de compra: Google los conserva en tu cuenta de Google Play; la copia de tu teléfono se queda hasta que desinstalas el juego.</li>
+  <li>Registros de compra de Unity: según la política propia de Unity. Diagnóstico del motor: 90 días, el plazo predeterminado que indica Unity.</li>
+  <li>Correos de asistencia: como máximo 1 año después de cerrar la consulta.</li>
+  <li>Datos que Google conserva para publicidad: según la política propia de Google.</li>
+  <li>Estadísticas de uso de Firebase: datos de eventos, 2 meses; datos de usuario vinculados a una instalación, 14 meses desde la última actividad. Informes de fallos: 90 días.</li>
+  <li>Partida guardada en Play Juegos: en tu cuenta de Google, hasta que la borres o se cierre la cuenta.</li>
+</ul>
+
+<h2>7. Menores</h2>
+<p>El juego no está dirigido a menores de 13 años y no recogemos a sabiendas datos personales suyos. Si crees que un menor de 13 años ha jugado y se han compartido datos, escríbenos y los borraremos. En algunos países hay que ser mayor para aceptar por tu cuenta los anuncios y las estadísticas (por ejemplo, 14 años en España y 16 en Alemania); si no llegas a esa edad, responde a la pantalla de consentimiento con tu madre, tu padre o tu tutor.</p>
+
+<h2>8. Seguridad</h2>
+<p>Todas las conexiones con los servicios en línea están cifradas (TLS). No guardamos contraseñas, comprobamos las compras en el dispositivo con la firma digital de Google Play y limitamos el acceso a los datos al mínimo necesario. Ningún sistema es totalmente seguro; si se produce una brecha, la notificaremos como exige la ley.</p>
+
+<h2 id="es-derechos">9. Tus derechos</h2>
+<p>Si vives en la UE, el Reino Unido o Suiza, tienes derecho a acceder a tus datos y obtener una copia, a rectificarlos, a suprimirlos, a limitar el tratamiento, a recibirlos en un formato portable, a <strong>oponerte</strong> al tratamiento basado en el interés legítimo y a retirar tu consentimiento en cualquier momento. También puedes reclamar ante la autoridad de protección de datos de tu país (en España, la Agencia Española de Protección de Datos).</p>
+<p>Según el artículo 11 de la KVKK puedes preguntarnos o pedirnos:</p>
+<ul>
+  <li>si se tratan tus datos personales y, en ese caso, información al respecto,</li>
+  <li>para qué se tratan y si se usan para ese fin,</li>
+  <li>a qué terceros se transfieren, en Turquía o en el extranjero,</li>
+  <li>que corrijamos los datos incompletos o erróneos,</li>
+  <li>que los borremos o destruyamos cuando se cumplan las condiciones legales,</li>
+  <li>que informemos de la corrección o el borrado a los terceros que recibieron los datos,</li>
+  <li>que revisemos un resultado que te perjudique y que proceda solo de un análisis automatizado,</li>
+  <li>que te indemnicemos si un tratamiento ilícito te ha causado un daño.</li>
+</ul>
+<p><strong>Cómo solicitarlo:</strong> escribe a <a href="mailto:papixel01@gmail.com?subject=Solicitud%20de%20datos">papixel01@gmail.com</a> con el asunto «Solicitud de datos». Indica tu nombre, lo que pides y lo que nos ayude a encontrar tu registro (modelo del teléfono, cuándo jugaste por última vez, el número de pedido si compraste algo). Para confirmar que la solicitud es tuya podemos pedirte más datos. Respondemos gratis en un plazo de 30 días; si la solicitud supone un coste adicional, donde se aplique la KVKK puede cobrarse la tarifa fijada por el Consejo turco de Protección de Datos Personales.</p>
+<p>Si rechazamos tu solicitud, si nuestra respuesta te parece insuficiente o si no respondemos a tiempo, puedes reclamar ante el Consejo de Protección de Datos Personales de Turquía en los 30 días siguientes a conocer la respuesta y, en todo caso, en los 60 días siguientes a tu solicitud. Si vives en otro país (por ejemplo, en Brasil, con la LGPD), escribe a la misma dirección para ejercer los derechos que te da su ley.</p>
+
+<h2 id="es-borrar">10. Borrar tus datos</h2>
+<ul>
+  <li>Tengas o no el juego instalado, envía un correo a <a href="mailto:papixel01@gmail.com?subject=Borrado%20de%20datos">papixel01@gmail.com</a> con el asunto «Borrado de datos». Más información: <a href="https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html#es">https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html</a></li>
+</ul>
+<p>Tu ID de jugador anónimo se borra en un plazo de 30 días. Borrar tus datos no reembolsa las compras: siguen vinculadas a tu cuenta de Google Play y puedes restaurarlas al reinstalar.</p>
+
+<h2>11. Cambios</h2>
+<p>Cuando actualizamos esta política cambiamos la fecha de arriba. Anunciamos los cambios importantes en el juego o en esta página.</p>
+
+<h2>12. Contacto</h2>
+<p>Papixel<br><a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+</section>
+
+<section id="pt" class="lang-section" lang="pt-BR" data-title="Política de privacidade — Spit: Balcony Bandit">
+<h1>Política de privacidade</h1>
+<p class="meta">Spit: Balcony Bandit (Android, <code>com.papixel.balconybandit</code>)<br>Última atualização: 29 de dezembro de 2026</p>
+<p class="docs"><a href="terms.html#pt">Termos de serviço</a><a href="delete-account.html#pt">Exclusão de dados</a></p>
+
+<div class="box">
+<p><strong>Em resumo</strong></p>
+<ul>
+  <li>Você joga sem criar conta. Não pedimos seu nome, e-mail, telefone, contatos, fotos nem localização exata, e o jogo não usa a câmera nem o microfone.</li>
+  <li>O jogo é gratuito e mostra anúncios. Há compras únicas opcionais; “Remover anúncios”, o Pacote inicial e a Varanda VIP desligam os anúncios obrigatórios.</li>
+  <li>O Google, que exibe os anúncios, usa dados do aparelho, como o ID de publicidade. No Espaço Econômico Europeu, no Reino Unido e na Suíça pedimos antes o seu consentimento. Em outros países você pode desligar os anúncios personalizados nas configurações do celular.</li>
+  <li>Para melhorar o jogo, usamos estatísticas de uso que não contêm seu nome e relatórios de falhas (Google Firebase). Nas regiões com tela de consentimento elas só começam com a sua autorização; nas demais você pode se opor escrevendo para nós.</li>
+  <li>Não vendemos seus dados por dinheiro.</li>
+</ul>
+</div>
+
+<h2>1. Quem somos</h2>
+<p>Esta política vale para o jogo publicado pela Papixel. A Papixel é a controladora dos dados segundo o Regulamento Geral de Proteção de Dados da UE (GDPR), o GDPR do Reino Unido e a Lei turca nº 6698 de proteção de dados pessoais (KVKK). Contato: <a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+
+<h2>2. Quais dados tratamos e por quê</h2>
+
+<h3>Dados do jogo que ficam no seu aparelho</h3>
+<p>As configurações (idioma, som, personagem, controles, o nome que você digita para jogar em dupla), seu progresso e os recibos das suas compras ficam no seu celular e são apagados dele quando você desinstala o jogo. Se o backup do Android estiver ligado, seu celular pode guardar uma cópia na sua conta do Google e trazê-la de volta quando você reinstalar; nós não vemos esse backup.</p>
+<p>Se você ligar o lembrete diário, a notificação é agendada no seu celular e nenhum dado é enviado para isso.</p>
+
+<h3>ID de jogador on-line</h3>
+<p>Quando você abre a página de dois jogadores, o jogo pergunta à Unity se as salas on-line estão abertas; nesse momento a Unity recebe um ID de instalação e seu endereço IP. Quando você cria uma sala pela internet ou entra em uma, é criado para você um ID de jogador <strong>anônimo</strong> no Unity Gaming Services. Anônimo quer dizer que ele não contém seu nome; o ID é próprio da sua instalação. Junto com ele tratamos o ID de instalação, a versão do aplicativo, o modelo do aparelho, o sistema operacional, o idioma e, durante a conexão, seu endereço IP.</p>
+<ul>
+  <li>Finalidade: fazer as salas on-line funcionarem, poder desligar à distância os recursos on-line e evitar abusos.</li>
+  <li>Base legal: execução de contrato (oferecer o jogo; art. 6(1)(b) do GDPR) e nosso legítimo interesse (segurança; art. 6(1)(f)).</li>
+</ul>
+
+<h3>Progresso no jogo</h3>
+<p>Pontos de experiência (XP), nível, tarefas, visuais liberados e estatísticas do jogo. Ficam no seu celular (o salvamento na nuvem do Play Games é explicado a seguir) e não são enviados a nenhum servidor nosso.</p>
+
+<h3>Google Play Games (salvamento na nuvem)</h3>
+<p>A versão para Android guarda seu progresso (XP, nível, tarefas, visuais liberados, álbum e estatísticas) na sua conta do Google com o recurso de jogos salvos do Google Play Games, para você continuar em outro celular. O jogo não lê seu nome, seu e-mail nem seu token de login; o SDK do Play Games conhece seu ID de jogador do Play Games.</p>
+<ul>
+  <li>Finalidade: guardar seu progresso e levá-lo de um aparelho para outro.</li>
+  <li>Base legal: execução de contrato (oferecer o jogo; art. 6(1)(b) do GDPR).</li>
+  <li>Para apagar, remova o jogo salvo nas configurações do Play Games ou escreva para nós.</li>
+</ul>
+
+<h3>Jogar em dupla</h3>
+<p>Quando você joga com outra pessoa, os dois aparelhos trocam o código da sala, o nome que você digitou para a sala, as jogadas e os endereços IP necessários para a conexão. Na mesma rede Wi-Fi os dados ficam nessa rede; pela internet a conexão passa pelo Unity Relay. Só quem está na sua sala vê esse nome; você não precisa usar o verdadeiro. Não há chat nem voz no jogo. O código da sala deixa de funcionar quando a partida termina.</p>
+<ul>
+  <li>Finalidade: conectar os dois celulares e permitir que vocês joguem juntos.</li>
+  <li>Base legal: execução de contrato (art. 6(1)(b) do GDPR).</li>
+</ul>
+
+<h3>Compras</h3>
+<p>Quem recebe o pagamento é o Google Play; nunca vemos os dados do seu cartão nem do pagamento. Quando você compra algo, o Google Play envia ao seu celular o ID do produto, o número do pedido, o token da compra, a data e a situação da compra (inclusive reembolsos). A compra é conferida no seu celular com a assinatura digital do Google Play; não temos servidor próprio.</p>
+<p>As compras no jogo funcionam pelo serviço de compras da Unity. Quando uma compra começa, é paga, é concluída ou falha, esse serviço envia um registro à Unity: o produto e o preço, o token da compra e o recibo do Google Play, o ID de instalação da Unity (e seu ID de jogador, se você jogou on-line), o modelo do aparelho, o sistema operacional, as configurações de idioma, a hora em que o aparelho foi ligado e o tamanho do armazenamento, a versão do jogo e quando ele foi instalado. Seu nome, seu e-mail e seu ID de publicidade não fazem parte desse registro.</p>
+<p>Como vendedores, também vemos no Google Play o número do pedido, o produto, a data, o valor, o modelo do aparelho e o país de quem comprou e, às vezes, o estado e o CEP.</p>
+<ul>
+  <li>Finalidade: confirmar que a compra é verdadeira, entregar e restaurar o que você comprou, cuidar de reembolsos e contestações, acompanhar erros de compra e receitas.</li>
+  <li>Base legal: execução de contrato (art. 6(1)(b) do GDPR), nossas obrigações legais (art. 6(1)(c)) e nosso legítimo interesse em acompanhar o funcionamento do serviço (art. 6(1)(f)).</li>
+</ul>
+
+<h3>Anúncios</h3>
+<p>Os anúncios aparecem nos menus e na tela de resultado (banner), entre partidas a cada certo número delas (tela cheia) e, só se você quiser, como anúncio premiado que dobra o XP de tarefas de uma partida. Nenhum anúncio aparece durante o jogo. Quem os exibe é o Google AdMob; eles vêm do Google e dos anunciantes com quem o Google trabalha. O Google pode coletar:</p>
+<ul>
+  <li>o ID de publicidade do Android e o App Set ID,</li>
+  <li>seu endereço IP e a localização aproximada obtida a partir dele (país, região, cidade),</li>
+  <li>modelo do aparelho, sistema operacional, idioma, tela e tipo de conexão,</li>
+  <li>interações com os anúncios (exibições, cliques, tempo assistido) e dados de erros e desempenho.</li>
+</ul>
+<p>Finalidade: mostrar anúncios, limitar a repetição do mesmo anúncio, medir resultados e evitar fraudes. Onde aparece uma tela de consentimento, os anúncios só são personalizados de acordo com seus interesses se você aceitar. Na Turquia e em outros países sem essa tela, inclusive no Brasil, o jogo não pergunta separadamente; se o seu ID de publicidade estiver ligado, o Google pode personalizar os anúncios. A seção 3 explica como desligar.</p>
+<p>Base legal: onde aparece uma tela de consentimento, seu <strong>consentimento</strong> para anúncios personalizados (art. 6(1)(a) do GDPR); nosso legítimo interesse para mostrar anúncios em outros países e, em todos os lugares, para anúncios não personalizados e prevenção a fraudes (art. 6(1)(f) do GDPR, art. 5/2-f da KVKK).</p>
+
+<h3>Estatísticas de uso e relatórios de falhas (Firebase)</h3>
+<p>Para entender como o jogo é jogado e corrigir erros, usamos os serviços Firebase do Google (Google Analytics for Firebase e Crashlytics). O Google trata esses dados em nosso nome.</p>
+<ul>
+  <li><strong>O que é coletado:</strong> eventos do jogo que não contêm seu nome (como modo de jogo, nível, faixas de duração e de pontuação, etapa do tutorial, interação com as telas de anúncios, loja e compra, se foi possível criar uma sala); um ID de instância do aplicativo, aleatório e próprio desta instalação; modelo do aparelho, sistema operacional, versão do aplicativo e idioma; uma localização aproximada obtida do seu endereço IP (o endereço IP não é registrado no Analytics); eventos de compra (ID, nome e preço do produto); e, se o jogo travar, um registro do erro, o estado do aplicativo e informações do aparelho.</li>
+  <li><strong>O que não é coletado:</strong> seu nome, seu apelido, códigos de sala, IDs do jogo ou do Google Play Games, texto livre e localização exata. O ID de publicidade não é usado nessa medição.</li>
+  <li><strong>Medição da receita de anúncios:</strong> o formato e a posição de cada anúncio exibido e a receita estimada informada pelo AdMob entram nas mesmas estatísticas, para sabermos quais anúncios sustentam o jogo e quanto.</li>
+  <li>Nosso projeto do Firebase está vinculado à nossa conta do AdMob; por isso essas estatísticas também são usadas no AdMob para informar a receita e melhorar os anúncios.</li>
+  <li>Finalidade: melhorar o jogo, encontrar partes difíceis e erros, corrigir travamentos.</li>
+  <li>Base legal: no Espaço Econômico Europeu, no Reino Unido e na Suíça, seu <strong>consentimento</strong> (tela de consentimento); na Turquia e nos demais países, nosso legítimo interesse (art. 5/2-f da KVKK); você pode se opor a qualquer momento.</li>
+  <li>Como desligar: onde a tela de consentimento se aplica, em <em>Ajustes › Anúncios e privacidade › Opções de privacidade</em>. Nos demais países o jogo não tem um botão próprio para isso; envie sua oposição para papixel01@gmail.com. Desinstalar o jogo também interrompe o envio. Se você desligou em uma versão anterior à 0.1.12, continua desligado.</li>
+  <li>Mantemos desligadas as opções do Google Analytics de compartilhar dados com os produtos do próprio Google.</li>
+</ul>
+
+<h3>Diagnóstico técnico (outros serviços)</h3>
+<p>O jogo roda no motor Unity. O diagnóstico do motor pode enviar à Unity um ID de instalação e de sessão, o modelo do aparelho, a versão do sistema operacional, dados de desempenho e, se o jogo travar, um registro do erro. O AdMob também envia ao Google seus próprios dados de erros e desempenho. Isso serve para corrigir erros e melhorar o funcionamento do jogo. Base legal: nosso legítimo interesse (art. 6(1)(f) do GDPR).</p>
+
+<h3>Quando você nos escreve</h3>
+<p>Se você nos enviar um e-mail, usamos seu endereço e sua mensagem apenas para responder. O rascunho aberto pela página de contato do jogo termina com a versão do aplicativo, o modelo do aparelho e o idioma; você pode apagar isso antes de enviar. Base legal: nosso legítimo interesse em responder a você (art. 6(1)(f) do GDPR); em pedidos sobre compras, a execução de contrato (art. 6(1)(b)).</p>
+
+<h3>Como coletamos os dados</h3>
+<p>Os dados são coletados por meio eletrônico e de forma totalmente automática pelo jogo e pelos serviços da Unity e do Google que ele contém; o que você escreve (nome da sala, e-mail) é digitado por você. Desligar o ID de publicidade ou se opor às estatísticas não impede você de jogar. Não tomamos decisões com efeito jurídico sobre você baseadas somente em tratamento automatizado.</p>
+
+<h2>3. Suas escolhas sobre anúncios</h2>
+<ul>
+  <li><strong>Espaço Econômico Europeu, Reino Unido e Suíça:</strong> na primeira abertura você vê uma tela de consentimento. Se ela se aplica a você, dá para mudar a escolha quando quiser em <em>Ajustes › Anúncios e privacidade › Opções de privacidade</em>, dentro do jogo.</li>
+  <li><strong>Estatísticas de uso e relatórios de falhas:</strong> onde a tela de consentimento se aplica, nada é medido até você aceitar, e retirar o consentimento interrompe a medição. Nos demais países, escreva para papixel01@gmail.com para se opor.</li>
+  <li><strong>Turquia e outros países, inclusive o Brasil:</strong> você pode desligar os anúncios personalizados no Android em <em>Configurações › Google › Anúncios</em>, excluindo ou redefinindo seu ID de publicidade.</li>
+  <li>Depois de comprar “Remover anúncios”, o Pacote inicial ou a Varanda VIP, não aparecem banners nem anúncios em tela cheia. Anúncios premiados só rodam quando você pede.</li>
+  <li>As leis de alguns estados dos EUA tratam o repasse de dados para publicidade personalizada como “sharing” ou “targeted advertising”. Você pode recusar com as configurações acima.</li>
+</ul>
+
+<h2>4. Com quem compartilhamos dados</h2>
+<p>Compartilhamos dados apenas com as empresas que usamos para o jogo funcionar e apenas para as finalidades desta política:</p>
+<ul>
+  <li><strong>Unity Technologies</strong> — salas on-line (login anônimo, configuração remota, Relay), serviço de compras e diagnóstico do motor. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Política de privacidade</a></li>
+  <li><strong>Google</strong> — Google Play (pagamentos, verificação de atualizações), salvamento na nuvem do Play Games, anúncios do AdMob, tela de consentimento e Firebase (estatísticas de uso, relatórios de falhas). <a href="https://policies.google.com/privacy">Política de privacidade</a> · <a href="https://policies.google.com/technologies/partner-sites">Como o Google usa dados de apps que utilizam seus serviços</a></li>
+</ul>
+<p>Para mostrar e medir anúncios, o AdMob pode compartilhar dados com as empresas de publicidade com que trabalha. Também podemos informar dados a autoridades públicas quando a lei exigir.</p>
+
+<h2>5. Transferência internacional</h2>
+<p>Os servidores desses fornecedores ficam nos Estados Unidos, na União Europeia e em outros países. Por isso, os dados que, segundo a seção 2, vão para a Unity ou para o Google são transferidos para o exterior com as finalidades indicadas lá; os dados que ficam no seu celular, não. Transferências a partir da Turquia estão sujeitas ao artigo 9 da KVKK. As transferências cobertas pelo GDPR se baseiam nas cláusulas contratuais padrão dos fornecedores.</p>
+
+<h2 id="pt-prazos">6. Por quanto tempo guardamos os dados</h2>
+<ul>
+  <li>Dados no seu aparelho: até você desinstalar o jogo.</li>
+  <li>ID de jogador anônimo: a Unity guarda até você pedir a exclusão.</li>
+  <li>Registros de compra: o Google guarda na sua conta do Google Play; a cópia no seu celular fica até você desinstalar o jogo.</li>
+  <li>Registros de compra da Unity: conforme a política da própria Unity. Diagnóstico do motor: 90 dias, o prazo padrão informado pela Unity.</li>
+  <li>E-mails de suporte: no máximo 1 ano depois de encerrado o pedido.</li>
+  <li>Dados que o Google guarda para publicidade: conforme a política do próprio Google.</li>
+  <li>Estatísticas de uso do Firebase: dados de eventos, 2 meses; dados de usuário ligados a uma instalação, 14 meses após a última atividade. Relatórios de falhas: 90 dias.</li>
+  <li>Jogo salvo no Play Games: na sua conta do Google, até você apagar ou a conta ser encerrada.</li>
+</ul>
+
+<h2>7. Crianças</h2>
+<p>O jogo não é voltado a menores de 13 anos e não coletamos dados pessoais deles de propósito. Se você acha que uma criança com menos de 13 anos jogou e houve envio de dados, escreva para nós e apagaremos os dados. Em alguns países é preciso ser mais velho para aceitar sozinho anúncios e estatísticas (por exemplo, 14 anos na Espanha e 16 na Alemanha); se você ainda não tem essa idade, responda à tela de consentimento junto com sua mãe, seu pai ou responsável.</p>
+
+<h2>8. Segurança</h2>
+<p>Todas as conexões com os serviços on-line são criptografadas (TLS). Não guardamos senhas, conferimos as compras no aparelho com a assinatura digital do Google Play e limitamos o acesso aos dados ao mínimo necessário. Nenhum sistema é totalmente seguro; se houver um vazamento, comunicaremos como a lei exige.</p>
+
+<h2 id="pt-direitos">9. Seus direitos</h2>
+<p>Se você mora no Brasil, a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018) lhe dá direitos como confirmar o tratamento, acessar e corrigir seus dados, pedir a eliminação e a portabilidade, saber com quem foram compartilhados e revogar o consentimento. Escreva para o endereço abaixo para usá-los; você também pode peticionar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<p>Se você mora na UE, no Reino Unido ou na Suíça, tem direito a acessar seus dados e receber uma cópia, inclusive em formato portátil, a corrigi-los, a apagá-los, a restringir o tratamento, a se <strong>opor</strong> ao tratamento baseado em legítimo interesse, a retirar o consentimento a qualquer momento e a reclamar à autoridade de proteção de dados do seu país.</p>
+<p>Pelo artigo 11 da KVKK, você pode nos perguntar ou pedir:</p>
+<ul>
+  <li>se seus dados pessoais são tratados e, em caso positivo, informações sobre isso,</li>
+  <li>para que são tratados e se são usados para esse fim,</li>
+  <li>para quais terceiros são transferidos, na Turquia ou no exterior,</li>
+  <li>a correção de dados incompletos ou errados,</li>
+  <li>a exclusão ou destruição quando as condições da lei forem atendidas,</li>
+  <li>que os terceiros que receberam os dados sejam avisados da correção ou exclusão,</li>
+  <li>a revisão de um resultado contra você que venha apenas de análise automatizada,</li>
+  <li>indenização, se um tratamento ilegal lhe causou dano.</li>
+</ul>
+<p><strong>Como pedir:</strong> escreva para <a href="mailto:papixel01@gmail.com?subject=Pedido%20sobre%20dados">papixel01@gmail.com</a> com o assunto “Pedido sobre dados”. Informe seu nome, o que você quer e o que nos ajude a achar seu registro (modelo do celular, quando jogou pela última vez, o número do pedido se comprou algo). Para confirmar que o pedido é seu, podemos pedir mais informações. Respondemos de graça em até 30 dias; se o pedido gerar custo extra, onde a KVKK se aplica pode ser cobrada a tarifa do Conselho de Proteção de Dados Pessoais da Turquia.</p>
+<p>Se recusarmos o pedido, se você achar a resposta insuficiente ou se não respondermos a tempo, você pode reclamar ao Conselho de Proteção de Dados Pessoais da Turquia em até 30 dias depois de conhecer a resposta e, em todo caso, em até 60 dias depois do pedido.</p>
+
+<h2 id="pt-excluir">10. Apagar seus dados</h2>
+<ul>
+  <li>Com ou sem o jogo instalado, envie um e-mail para <a href="mailto:papixel01@gmail.com?subject=Exclus%C3%A3o%20de%20dados">papixel01@gmail.com</a> com o assunto “Exclusão de dados”. Detalhes: <a href="https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html#pt">https://cansuecevit.github.io/papixel-privacy/balcony-bandit/delete-account.html</a></li>
+</ul>
+<p>Seu ID de jogador anônimo é apagado em até 30 dias. Apagar os dados não reembolsa compras: elas continuam ligadas à sua conta do Google Play e podem ser restauradas quando você reinstalar.</p>
+
+<h2>11. Mudanças</h2>
+<p>Quando atualizamos esta política, mudamos a data acima. Avisamos sobre mudanças importantes no jogo ou nesta página.</p>
+
+<h2>12. Contato</h2>
+<p>Papixel<br><a href="mailto:papixel01@gmail.com">papixel01@gmail.com</a></p>
+</section>
+
 </main>
+<script>
+/* Language switch. Everything is in this file; without JavaScript all languages stay visible below each other. */
+(function () {
+  var sections = [].slice.call(document.querySelectorAll('.lang-section'));
+  var links = [].slice.call(document.querySelectorAll('.lang a'));
+  function byId(id) { return sections.filter(function (s) { return s.id === id; })[0]; }
+  function fromHash() {
+    var id = location.hash.slice(1);
+    var target = id && document.getElementById(id);
+    return (target && target.closest('.lang-section')) || byId(id.slice(0, 2).toLowerCase());
+  }
+  function fromBrowser() {
+    var wanted = navigator.languages || [navigator.language || ''];
+    for (var i = 0; i < wanted.length; i++) {
+      var found = byId(String(wanted[i]).slice(0, 2).toLowerCase());
+      if (found) return found;
+    }
+    return byId('en');
+  }
+  function show(section) {
+    sections.forEach(function (s) { s.classList.toggle('on', s === section); });
+    links.forEach(function (a) {
+      if (a.hash === '#' + section.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+    document.documentElement.lang = section.lang;
+    document.title = section.getAttribute('data-title');
+    var inner = location.hash.length > 3 && document.getElementById(location.hash.slice(1));
+    if (inner && section.contains(inner)) inner.scrollIntoView(); else window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', function () { var s = fromHash(); if (s) show(s); });
+  show(fromHash() || fromBrowser());
+})();
+</script>
 </body>
 </html>
