@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Spit: Balcony Bandit – Room</title>
+<meta property="og:title" content="Spit: Balcony Bandit">
+<meta property="og:description" content="Your friend has a room open. Tap to join! / Arkadaşının odası açık. Dokun, katıl!">
+<meta property="og:image" content="https://cansuecevit.github.io/papixel-privacy/img/balcony-bandit-icon.png">
+<link rel="icon" href="../../img/balcony-bandit-icon.png">
+<style>
+  :root { --bg: #f6e3bd; --card: #fff6e0; --ink: #4a2a18; --soft: #7d5a43; --go: #d9482b; --go-deep: #a8321a; --tan: #d9b27c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px 16px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.45; }
+  main { width: 100%; max-width: 440px; background: var(--card); border: 2px solid var(--tan); border-radius: 28px; padding: 28px 22px; text-align: center; }
+  img { width: 104px; height: 104px; border-radius: 24px; }
+  h1 { font-size: 1.5rem; line-height: 1.25; margin: 16px 0 18px; }
+  .code { font: 800 2rem/1 ui-monospace, Consolas, monospace; letter-spacing: .12em; background: #fff; border: 2px dashed var(--tan); border-radius: 16px; padding: 16px 8px; margin: 0 0 20px; overflow-wrap: anywhere; }
+  .btn { display: block; text-decoration: none; font-weight: 700; border-radius: 18px; padding: 16px 18px; margin-top: 12px; }
+  .go { background: var(--go); color: #fff; font-size: 1.25rem; box-shadow: 0 5px 0 var(--go-deep); }
+  .get { border: 2px solid var(--tan); color: var(--ink); background: #fff; margin-top: 20px; }
+  .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  p { color: var(--soft); margin: 16px 0 0; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <img src="../../img/balcony-bandit-icon.png" alt="">
+  <h1 id="title">Your friend is waiting!</h1>
+  <div class="code" id="code" hidden></div>
+  <a class="btn go" id="go" hidden>Join the room</a>
+  <a class="btn get" id="get" href="https://play.google.com/store/apps/details?id=com.papixel.balconybandit">Get the game on Google Play</a>
+  <p id="note">No game yet? Install it, then tap the link again.</p>
+</main>
+<script>
+// The code stands after the '#', so it never reaches the web server. Same rules as Core/Online/RoomLink.cs.
+var TEXT = {
+  en: ["Your friend is waiting!", "Join the room", "Get the game on Google Play", "No game yet? Install it, then tap the link again.", "This link has no room. Ask your friend for a new one.", "Open the link on an Android phone to join."],
+  tr: ["Arkadaşın bekliyor!", "Odaya gir", "Oyunu Google Play’den indir", "Oyun yok mu? İndir, sonra bağlantıya yeniden dokun.", "Bu bağlantıda oda yok. Arkadaşından yenisini iste.", "Katılmak için bağlantıyı Android telefonda aç."],
+  de: ["Du wirst erwartet!", "In den Raum", "Spiel bei Google Play laden", "Noch kein Spiel? Installiere es und tippe den Link noch einmal an.", "Dieser Link enthält keinen Raum. Lass dir einen neuen schicken.", "Öffne den Link auf einem Android-Handy, um mitzuspielen."],
+  es: ["¡Te están esperando!", "Entrar en la sala", "Conseguir el juego en Google Play", "¿Aún no lo tienes? Instálalo y vuelve a tocar el enlace.", "Este enlace no tiene sala. Pide uno nuevo.", "Abre el enlace en un teléfono Android para entrar."],
+  pt: ["Estão esperando você!", "Entrar na sala", "Baixar o jogo no Google Play", "Ainda não tem o jogo? Instale e toque no link de novo.", "Este link não tem sala. Peça um novo.", "Abra o link em um celular Android para entrar."]
+};
+var lang = (navigator.language || "en").slice(0, 2).toLowerCase();
+if (!TEXT[lang]) lang = "en";
+var t = TEXT[lang];
+function id(name) { return document.getElementById(name); }
+function show() {
+  var found = /^(w-)?([A-Z0-9]{3,12})$/.exec(decodeURIComponentSafe(location.hash.slice(1)).toUpperCase().replace(/^W-/, "w-"));
+  var android = /Android/i.test(navigator.userAgent);
+  document.documentElement.lang = lang;
+  id("title").textContent = found ? t[0] : t[4];
+  id("go").textContent = t[1];
+  id("get").textContent = t[2];
+  id("note").textContent = android ? t[3] : t[5];
+  id("code").hidden = !found;
+  id("go").hidden = !(found && android);
+  if (!found) return;
+  id("code").textContent = found[2].replace(/(.{3})(?=.)/g, "$1-");
+  id("go").href = "intent://room/" + (found[1] || "") + found[2]
+    + "#Intent;scheme=balconybandit;package=com.papixel.balconybandit;S.browser_fallback_url="
+    + encodeURIComponent(id("get").href) + ";end";
+}
+function decodeURIComponentSafe(text) { try { return decodeURIComponent(text); } catch (e) { return ""; } }
+addEventListener("hashchange", show);
+show();
+</script>
+</body>
+</html>
